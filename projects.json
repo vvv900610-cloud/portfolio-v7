@@ -17,7 +17,7 @@
       "category": "Campaign Design",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/ad0db22e-d7e5-48d8-8f05-0190358035c8.jpg",
+      "cover": "assets/760aaf13-1dec-459c-85dd-06609f9ef29e.jpg",
       "gallery": [
         "assets/9566ea41-50e0-49aa-843a-9680cab357ed.jpg",
         "assets/d09ea461-91f4-49fe-8b9f-01e5ea105eca.png"
@@ -52,6 +52,30 @@
         "識別證"
       ],
       "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
+    },
+    {
+      "id": "p17956591021722lnr",
+      "title": "未命名作品",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false
+    },
+    {
+      "id": "p1795665133256aaa5",
+      "title": "未命名作品",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false
     }
   ]
 }
