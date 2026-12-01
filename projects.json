@@ -81,9 +81,14 @@
       "category": "Campaign Design",
       "description": "",
       "descriptionEn": "",
-      "cover": "",
+      "cover": "assets/e6a7cd4c-1a11-41da-b3bd-16b59acb871e.jpg",
       "gallery": [],
-      "hero": false
+      "hero": false,
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
