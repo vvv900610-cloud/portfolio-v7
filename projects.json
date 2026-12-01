@@ -66,12 +66,12 @@
         "assets/8e5eabf6-5c7f-4bfe-9139-69940ea5a2eb.jpg",
         "assets/c72375b0-89c9-401b-9937-a0c0b29633bb.jpg"
       ],
-      "hero": false,
+      "hero": true,
       "coverCaption": "",
       "galleryCaptions": [
         ""
       ],
-      "heroImage": "assets/68dfe4b0-ad39-4965-8767-5f9f2b936294.jpg"
+      "heroImage": "assets/a8cccb29-6f18-4ff1-8fe3-e00d9b7e1bfe.jpg"
     },
     {
       "id": "p1795665133256aaa5",
