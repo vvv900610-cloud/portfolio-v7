@@ -1,12 +1,13 @@
 {
   "settings": {
-    "aboutZh": "",
+    "aboutZh": "喜歡設計，也喜歡透過不同的方式，讓平凡的事物多一點不一樣。\n平時的創作以品牌視覺、社群設計及印刷品為主，享受從一個想法開始，慢慢整理、嘗試，直到它成為一件完整作品的過程。\n希望自己的設計不只是好看，也能讓人感受到其中想傳達的訊息。\n這裡記錄著我的作品，也記錄著我在設計路上的每一次嘗試與成長。",
     "email": "",
     "heroRatio": "16:9",
     "heroFit": "cover",
     "heroPosition": 50,
     "autoplay": true,
-    "interval": 4000
+    "interval": 4000,
+    "englishFont": "Inter"
   },
   "projects": [
     {
@@ -1007,30 +1008,6 @@
         ""
       ],
       "heroImage": ""
-    },
-    {
-      "id": "p1796216782389sch5",
-      "title": "未命名作品",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false
-    },
-    {
-      "id": "p17962176132132cgm",
-      "title": "未命名作品",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false
     },
     {
       "id": "p1796218626780gdmx",
