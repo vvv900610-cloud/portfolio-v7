@@ -480,7 +480,7 @@
       ],
       "hero": false,
       "visible": true,
-      "printSeries": false,
+      "printSeries": true,
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
