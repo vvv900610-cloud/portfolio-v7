@@ -39,6 +39,37 @@
       "socialImages": []
     },
     {
+      "id": "p1796197889639cszq",
+      "title": "EX30 上市發表會",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/c46d861c-1679-43d2-a350-7e4db570bcb8.jpg",
+      "gallery": [
+        "assets/ddefc8ea-5348-461e-b565-973e53197b42.png",
+        "assets/4f3f4f51-740a-4a1d-bf6c-67333779a3e1.png"
+      ],
+      "hero": false,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "闖關卡設計",
+        "落地立牌設計"
+      ],
+      "heroImage": ""
+    },
+    {
       "id": "p1796195388809pk4b",
       "title": "SWIFT 火力全開 烤肉之夜",
       "titleEn": "",
@@ -121,36 +152,6 @@
         "識別證 (AI模擬圖)"
       ],
       "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
-    },
-    {
-      "id": "p17956591021722lnr",
-      "title": "2025 MIZUNO 美津濃 馬拉松接力賽 突破自我",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/7705e83b-b964-45c4-87b1-658d3141de2a.jpg",
-      "gallery": [
-        "assets/7dd6e1e7-a654-420f-aa1e-9f245d29eca7.png"
-      ],
-      "hero": true,
-      "coverCaption": "",
-      "galleryCaptions": [
-        "X展面設計 (AI模擬圖)",
-        ""
-      ],
-      "heroImage": "assets/a8cccb29-6f18-4ff1-8fe3-e00d9b7e1bfe.jpg",
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": []
     },
     {
       "id": "p17961868590568sie",
@@ -347,6 +348,36 @@
       ],
       "heroImage": "",
       "visible": true
+    },
+    {
+      "id": "p17956591021722lnr",
+      "title": "2025 MIZUNO 美津濃 馬拉松接力賽 突破自我",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/7705e83b-b964-45c4-87b1-658d3141de2a.jpg",
+      "gallery": [
+        "assets/7dd6e1e7-a654-420f-aa1e-9f245d29eca7.png"
+      ],
+      "hero": true,
+      "coverCaption": "",
+      "galleryCaptions": [
+        "X展面設計 (AI模擬圖)",
+        ""
+      ],
+      "heroImage": "assets/a8cccb29-6f18-4ff1-8fe3-e00d9b7e1bfe.jpg",
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": []
     },
     {
       "id": "p1795665133256aaa5",
