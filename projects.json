@@ -11,7 +11,7 @@
   "projects": [
     {
       "id": "p17956581396424aft",
-      "title": "2026台北新車暨新能源車大展",
+      "title": "2026 台北新車暨新能源車大展",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Campaign Design",
@@ -24,10 +24,19 @@
       "hero": true,
       "coverCaption": "",
       "galleryCaptions": [
-        "EDM 設計",
         "A4 立牌 / 識別證 (AI模擬圖)"
       ],
-      "heroImage": "assets/b814b975-95b6-42a8-99b0-ef9df5a06acd.jpg"
+      "heroImage": "assets/b814b975-95b6-42a8-99b0-ef9df5a06acd.jpg",
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": []
     },
     {
       "id": "p1795658510417gniy",
@@ -81,11 +90,21 @@
       "cover": "assets/e6a7cd4c-1a11-41da-b3bd-16b59acb871e.jpg",
       "gallery": [],
       "hero": true,
-      "coverCaption": "",
+      "coverCaption": "活動EDM設計",
       "galleryCaptions": [
         ""
       ],
-      "heroImage": "assets/6d78de0d-0a0b-40e9-acdf-b1237f3514ef.jpg"
+      "heroImage": "assets/6d78de0d-0a0b-40e9-acdf-b1237f3514ef.jpg",
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": []
     },
     {
       "id": "p1796185663851mu57",
