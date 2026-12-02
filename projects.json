@@ -203,7 +203,7 @@
       "hero": false,
       "socialLayout": "auto",
       "socialFormat": "line",
-      "socialName": "",
+      "socialName": "SUZUKI 凱騰鈴木汽車",
       "socialAvatar": "",
       "socialText": "",
       "socialImages": [
@@ -213,7 +213,10 @@
       "galleryCaptions": [
         ""
       ],
-      "heroImage": ""
+      "heroImage": "",
+      "lineType": "menu",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單"
     },
     {
       "id": "p1796191055077x5zo",
