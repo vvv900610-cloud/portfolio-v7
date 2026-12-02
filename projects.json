@@ -323,6 +323,39 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p17961933728300b3g",
+      "title": "多頁廣告設定",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Social & Digital",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "socialLayout": "auto",
+      "socialFormat": "line",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [
+        "assets/3ed469d0-1caf-4289-9c5a-20e7a98182cb.png",
+        "assets/597054b2-bc90-4833-a725-91d7eded5349.png",
+        "assets/020a166f-0e19-4e59-ad88-a11e1e9199b0.png",
+        "assets/b58dbe14-1245-4ddc-a26b-fe13990f38aa.png",
+        "assets/00661dcf-48e8-4728-a614-305418194a85.png",
+        "assets/8ef024ef-baa5-4479-9ef0-a683b9c4e652.png"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
