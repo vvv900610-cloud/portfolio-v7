@@ -364,6 +364,33 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p1796196839554o91m",
+      "title": "溫馨聖誕月假日賞車會",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/c1a5cb64-0fa3-4a96-8f22-fed08532f7c4.jpg",
+      "gallery": [],
+      "hero": true,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": "assets/81f05940-d240-454a-9658-128a94b7b6a4.jpg"
     }
   ]
 }
