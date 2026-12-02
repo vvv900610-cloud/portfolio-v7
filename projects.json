@@ -415,33 +415,6 @@
       "socialImages": []
     },
     {
-      "id": "p1795665133256aaa5",
-      "title": "JIMNY 都會探險計畫",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/e6a7cd4c-1a11-41da-b3bd-16b59acb871e.jpg",
-      "gallery": [],
-      "hero": true,
-      "coverCaption": "活動EDM設計",
-      "galleryCaptions": [
-        ""
-      ],
-      "heroImage": "assets/6d78de0d-0a0b-40e9-acdf-b1237f3514ef.jpg",
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": []
-    },
-    {
       "id": "p1796185663851mu57",
       "title": "2026 基隆潮境海灣節",
       "titleEn": "",
@@ -459,69 +432,6 @@
         "X展面設計 (AI模擬圖)"
       ],
       "heroImage": "assets/fc4a1361-8386-4657-9af5-e9f16d3076ca.jpg"
-    },
-    {
-      "id": "p1796196839554o91m",
-      "title": "溫馨聖誕月假日賞車會",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/c1a5cb64-0fa3-4a96-8f22-fed08532f7c4.jpg",
-      "gallery": [],
-      "hero": true,
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [],
-      "coverCaption": "",
-      "galleryCaptions": [
-        ""
-      ],
-      "heroImage": "assets/81f05940-d240-454a-9658-128a94b7b6a4.jpg"
-    },
-    {
-      "id": "p1796199774654ezlz",
-      "title": "未命名作品",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false
-    },
-    {
-      "id": "p1796202043847vndq",
-      "title": "未命名作品",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false
-    },
-    {
-      "id": "p1796202990994z82i",
-      "title": "未命名作品",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false
     },
     {
       "id": "p1796203669805ywmk",
