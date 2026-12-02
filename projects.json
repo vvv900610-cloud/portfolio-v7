@@ -105,6 +105,39 @@
         "X展面設計 (AI模擬圖)"
       ],
       "heroImage": "assets/fc4a1361-8386-4657-9af5-e9f16d3076ca.jpg"
+    },
+    {
+      "id": "p179618640610922az",
+      "title": "未命名作品",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false
+    },
+    {
+      "id": "p17961868590568sie",
+      "title": "凱銳食在行",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Typography & Visual Exploration",
+      "description": "企劃LOGO設計\n以開 VOLVO 帶大家去吃美食為主題的企劃",
+      "descriptionEn": "",
+      "cover": "assets/00eb47d4-592f-4449-93d3-095c315541b1.jpg",
+      "gallery": [
+        "assets/b36afbc1-08f7-4da9-b574-09392bd894db.png",
+        "assets/8a742ea0-0156-46d2-9bc2-9ecdd29f3e51.png",
+        "assets/953beaab-2ed6-4bbc-a80d-345d860d27a6.png"
+      ],
+      "hero": true,
+      "coverCaption": "凱銳食在行 企劃LOGO設計",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
