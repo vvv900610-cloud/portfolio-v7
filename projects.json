@@ -107,18 +107,6 @@
       "heroImage": "assets/fc4a1361-8386-4657-9af5-e9f16d3076ca.jpg"
     },
     {
-      "id": "p179618640610922az",
-      "title": "未命名作品",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false
-    },
-    {
       "id": "p17961868590568sie",
       "title": "凱銳食在行",
       "titleEn": "",
@@ -219,16 +207,35 @@
       "lineMenuTitle": "圖文選單"
     },
     {
-      "id": "p1796191055077x5zo",
-      "title": "未命名作品",
+      "id": "p1796192169510hapi",
+      "title": "【 SUZUKI 凱騰鈴木｜JIMNY × TOMICA 55th 把路走成自己的】",
       "titleEn": "",
       "brand": "SUZUKI",
-      "category": "Campaign Design",
+      "category": "Social & Digital",
       "description": "",
       "descriptionEn": "",
       "cover": "",
       "gallery": [],
-      "hero": false
+      "hero": false,
+      "socialLayout": "horizontal",
+      "socialFormat": "multi",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "【 SUZUKI 凱騰鈴木｜JIMNY × TOMICA 55th 把路走成自己的】\n沒有柏油就自己找路\n沒有目的地也沒關係\nJIMNY × TOMICA 55th 聯名車\n不是為了停在展示間是為了停在你沒去過的地方\n🌲4WD 四驅系統 碎石、泥地照樣走\n⛰短軸距硬派車身轉彎就是冒險的開始\n🎒55 週年聯名塗裝把玩具精神開進真實世界\n山風吹過車頂腳踩在礫石地上\n這一刻手機沒訊號也沒關係\n因為風景就在眼前\n給那些週末只想往山裡走\n把生活過得比地圖還野的人\nJIMNY × TOMICA 55th\u000b戶外不只是風格是日常\n歡迎來凱騰鈴木展示中心賞車試乘吧！\n線上預約試駕：https://reurl.cc/NlN73e\nSUZUKI 凱騰鈴木汽車\n📍南港展示暨服務中心 | 02-2789-1588\n台北市南港區南港路三段133號\n📍基隆展示暨服務中心 | 02-2456-0699\n基隆市七堵區俊德街1-1號\n📍民族展示暨服務中心 | 02-2518-0809 \n台北市中山區民族東路97-1號\n📍北投展示暨服務中心 | 02-2821-1128 \n台北市北投區承德路六段337號\n📍內湖展示中心 | 02-2793-0198\n台北市內湖區新湖二路168號\n📍木柵展示中心 | 02-2936-0610\n台北市木柵路一段257巷1號",
+      "socialImages": [
+        "assets/279f6849-3a37-45f8-a833-e1194c957e42.jpg",
+        "assets/13c92cdc-509d-4cec-8818-7fabedef326a.jpg",
+        "assets/5fe3b9aa-2357-4acf-8751-2c9e827adbe9.jpg",
+        "assets/c3456488-6916-466c-920c-3b576f99d053.jpg"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
