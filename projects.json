@@ -60,12 +60,12 @@
       "descriptionEn": "",
       "cover": "assets/7705e83b-b964-45c4-87b1-658d3141de2a.jpg",
       "gallery": [
-        "assets/8e5eabf6-5c7f-4bfe-9139-69940ea5a2eb.jpg",
         "assets/c72375b0-89c9-401b-9937-a0c0b29633bb.jpg"
       ],
       "hero": true,
       "coverCaption": "",
       "galleryCaptions": [
+        "X展面設計 (AI模擬圖)",
         ""
       ],
       "heroImage": "assets/a8cccb29-6f18-4ff1-8fe3-e00d9b7e1bfe.jpg"
@@ -86,6 +86,25 @@
         ""
       ],
       "heroImage": "assets/6d78de0d-0a0b-40e9-acdf-b1237f3514ef.jpg"
+    },
+    {
+      "id": "p1796185663851mu57",
+      "title": "2026 基隆潮境海灣節",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/1b2940bc-00e6-4fce-a83f-556e92c715a0.jpg",
+      "gallery": [
+        "assets/860c4ef1-f101-44cd-8c68-db8b7e68af27.png"
+      ],
+      "hero": true,
+      "coverCaption": "",
+      "galleryCaptions": [
+        "X展面設計 (AI模擬圖)"
+      ],
+      "heroImage": "assets/fc4a1361-8386-4657-9af5-e9f16d3076ca.jpg"
     }
   ]
 }
