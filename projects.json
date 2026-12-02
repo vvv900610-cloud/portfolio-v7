@@ -505,10 +505,13 @@
       "description": "",
       "descriptionEn": "",
       "cover": "",
-      "gallery": [],
+      "gallery": [
+        "assets/9a19fed0-34e0-4fde-a5f1-762f02064999.png",
+        "assets/4ddf317f-4235-4b9f-a084-dd8bc71d3853.png"
+      ],
       "hero": false,
       "visible": true,
-      "printSeries": false,
+      "printSeries": true,
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
