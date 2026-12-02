@@ -73,27 +73,6 @@
       "heroImage": ""
     },
     {
-      "id": "p1795658510417gniy",
-      "title": "e-VITARA x JIMNY 信義限定車展",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/336ad202-dfed-4911-b6b6-aa048a9ac961.jpg",
-      "gallery": [
-        "assets/073ecc71-d271-4fe4-b660-dd5612a136a5.png",
-        "assets/d63886cc-446f-41dc-bad7-85ea3651a0c4.png"
-      ],
-      "hero": true,
-      "coverCaption": "",
-      "galleryCaptions": [
-        "X展面設計 (AI模擬圖)",
-        "識別證 (AI模擬圖)"
-      ],
-      "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
-    },
-    {
       "id": "p17961969535433xfe",
       "title": "SHIFT88 x SUZUKI 改裝車展",
       "titleEn": "",
@@ -121,6 +100,27 @@
         "背板設計 (AI模擬圖)"
       ],
       "heroImage": "assets/6402f018-9967-4eb0-9b10-e12482e14fe2.jpg"
+    },
+    {
+      "id": "p1795658510417gniy",
+      "title": "e-VITARA x JIMNY 信義限定車展",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/336ad202-dfed-4911-b6b6-aa048a9ac961.jpg",
+      "gallery": [
+        "assets/073ecc71-d271-4fe4-b660-dd5612a136a5.png",
+        "assets/d63886cc-446f-41dc-bad7-85ea3651a0c4.png"
+      ],
+      "hero": true,
+      "coverCaption": "",
+      "galleryCaptions": [
+        "X展面設計 (AI模擬圖)",
+        "識別證 (AI模擬圖)"
+      ],
+      "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
     },
     {
       "id": "p17956591021722lnr",
