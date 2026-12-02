@@ -39,6 +39,40 @@
       "socialImages": []
     },
     {
+      "id": "p1796195388809pk4b",
+      "title": "SWIFT 火力全開 烤肉之夜",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "為了慶祝 SWIFT 20 周年，邀請 SWIFT 車主回廠烤肉",
+      "descriptionEn": "",
+      "cover": "assets/56fe222b-0f0b-4879-8ef2-58e94a9c8eb0.jpg",
+      "gallery": [
+        "assets/4d1bf252-7b7f-482a-8a32-8ef3d0b1bfc5.png",
+        "assets/8422a84c-e1f7-4445-8350-be2941399bb0.png",
+        "assets/7fb4beda-9078-4e2e-8f39-bdbad749c713.png"
+      ],
+      "hero": false,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "集點卡 / 折價券",
+        "SWFT 20 周年紀念貼紙",
+        "A4 桌上立牌",
+        ""
+      ],
+      "heroImage": ""
+    },
+    {
       "id": "p1795658510417gniy",
       "title": "e-VITARA x JIMNY 信義限定車展",
       "titleEn": "",
@@ -58,6 +92,35 @@
         "識別證 (AI模擬圖)"
       ],
       "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
+    },
+    {
+      "id": "p17961969535433xfe",
+      "title": "SHIFT88 x SUZUKI 改裝車展",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/4d0cdcb5-786a-4664-9ea8-3f2ff0451ce0.jpg",
+      "gallery": [
+        "assets/29856b3c-16d3-4011-9b3c-7c52e690a2f5.png"
+      ],
+      "hero": true,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "背板設計 (AI模擬圖)"
+      ],
+      "heroImage": "assets/6402f018-9967-4eb0-9b10-e12482e14fe2.jpg"
     },
     {
       "id": "p17956591021722lnr",
@@ -88,52 +151,6 @@
       "socialAvatar": "",
       "socialText": "",
       "socialImages": []
-    },
-    {
-      "id": "p1795665133256aaa5",
-      "title": "JIMNY 都會探險計畫",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/e6a7cd4c-1a11-41da-b3bd-16b59acb871e.jpg",
-      "gallery": [],
-      "hero": true,
-      "coverCaption": "活動EDM設計",
-      "galleryCaptions": [
-        ""
-      ],
-      "heroImage": "assets/6d78de0d-0a0b-40e9-acdf-b1237f3514ef.jpg",
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": []
-    },
-    {
-      "id": "p1796185663851mu57",
-      "title": "2026 基隆潮境海灣節",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/1b2940bc-00e6-4fce-a83f-556e92c715a0.jpg",
-      "gallery": [
-        "assets/860c4ef1-f101-44cd-8c68-db8b7e68af27.png"
-      ],
-      "hero": true,
-      "coverCaption": "",
-      "galleryCaptions": [
-        "X展面設計 (AI模擬圖)"
-      ],
-      "heroImage": "assets/fc4a1361-8386-4657-9af5-e9f16d3076ca.jpg"
     },
     {
       "id": "p17961868590568sie",
@@ -332,20 +349,21 @@
       "visible": true
     },
     {
-      "id": "p1796195388809pk4b",
-      "title": "SWIFT 火力全開 烤肉之夜",
+      "id": "p1795665133256aaa5",
+      "title": "JIMNY 都會探險計畫",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Campaign Design",
-      "description": "為了慶祝 SWIFT 20 周年，邀請 SWIFT 車主回廠烤肉",
+      "description": "",
       "descriptionEn": "",
-      "cover": "assets/56fe222b-0f0b-4879-8ef2-58e94a9c8eb0.jpg",
-      "gallery": [
-        "assets/4d1bf252-7b7f-482a-8a32-8ef3d0b1bfc5.png",
-        "assets/8422a84c-e1f7-4445-8350-be2941399bb0.png",
-        "assets/7fb4beda-9078-4e2e-8f39-bdbad749c713.png"
+      "cover": "assets/e6a7cd4c-1a11-41da-b3bd-16b59acb871e.jpg",
+      "gallery": [],
+      "hero": true,
+      "coverCaption": "活動EDM設計",
+      "galleryCaptions": [
+        ""
       ],
-      "hero": false,
+      "heroImage": "assets/6d78de0d-0a0b-40e9-acdf-b1237f3514ef.jpg",
       "visible": true,
       "socialLayout": "auto",
       "socialFormat": "normal",
@@ -355,15 +373,26 @@
       "socialName": "",
       "socialAvatar": "",
       "socialText": "",
-      "socialImages": [],
+      "socialImages": []
+    },
+    {
+      "id": "p1796185663851mu57",
+      "title": "2026 基隆潮境海灣節",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/1b2940bc-00e6-4fce-a83f-556e92c715a0.jpg",
+      "gallery": [
+        "assets/860c4ef1-f101-44cd-8c68-db8b7e68af27.png"
+      ],
+      "hero": true,
       "coverCaption": "",
       "galleryCaptions": [
-        "集點卡 / 折價券",
-        "SWFT 20 周年紀念貼紙",
-        "A4 桌上立牌",
-        ""
+        "X展面設計 (AI模擬圖)"
       ],
-      "heroImage": ""
+      "heroImage": "assets/fc4a1361-8386-4657-9af5-e9f16d3076ca.jpg"
     },
     {
       "id": "p1796196839554o91m",
