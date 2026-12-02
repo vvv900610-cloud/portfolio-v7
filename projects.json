@@ -1090,7 +1090,15 @@
         "assets/e3e22c76-26f1-499b-89bb-c2be6ec70768.png",
         "assets/5c563c54-1463-4a70-8e2a-2ad44921f780.png",
         "assets/c921e238-cfaa-464d-becc-7c0d7c4b3da4.png",
-        "assets/afe9a986-f49b-428f-843b-6caa44fc681a.png"
+        "assets/afe9a986-f49b-428f-843b-6caa44fc681a.png",
+        "assets/865d0c36-7621-4626-994b-2cf48231dc38.png",
+        "assets/6e45312e-a09c-4153-997b-f67cfbc16d2d.png",
+        "assets/a49983a4-b830-4bfb-8a5f-e3acf72db569.png",
+        "assets/2dad399a-9f74-43cb-a4d7-95b66eac3e3b.png",
+        "assets/8740feae-09c5-4869-bf8d-38c6b97477c5.png",
+        "assets/d2f5290f-7505-40c9-b7bf-7c7d43b5ef2f.png",
+        "assets/ffd1191e-8d82-48d7-9204-30fbd931d889.png",
+        "assets/5a0a754b-8aed-4893-80aa-09bbf8330fc0.png"
       ],
       "hero": false,
       "fbPosts": [
@@ -1100,7 +1108,7 @@
         }
       ],
       "visible": true,
-      "printSeries": false,
+      "printSeries": true,
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
