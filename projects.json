@@ -463,6 +463,99 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p1796204184240mzty",
+      "title": "生日賀圖",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Event & Print",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [
+        "assets/3f4fbeaf-93ab-49fd-b1a7-0dfcd7a51f1c.jpg",
+        "assets/1cc0b71e-8153-4397-b161-405623f41072.jpg",
+        "assets/71b39f49-8e2e-4688-8cac-c512fbc79cf1.jpg"
+      ],
+      "hero": false,
+      "visible": true,
+      "printSeries": false,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
+    },
+    {
+      "id": "p17962045639512enq",
+      "title": "明信片",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Event & Print",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "visible": true,
+      "printSeries": false,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
+    },
+    {
+      "id": "p1796204678686jes2",
+      "title": "【VOLVO 凱銳｜國際野餐日夏天就該好好 CHILL",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Social & Digital",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "visible": true,
+      "printSeries": false,
+      "socialLayout": "horizontal",
+      "socialFormat": "multi",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "【VOLVO 凱銳｜國際野餐日夏天就該好好 CHILL】\n🍃六月陽光剛剛好\n風輕雲淡最適合放慢步調\n帶著 VOLVO 精品野餐墊與不倒杯\n挑個公園草地鋪好專屬的舒適角落\n讓日常變成理想生活\u000b\n陪你一起走過生活的每個剛好\n剛剛好就是最好\nVOLVO 凱銳北區汽車\n🇸🇪中和旗艦展示中心｜02-2228-8800\n🇸🇪新莊旗艦展示中心｜02-8993-8282\n🇸🇪宏匯廣場城市展間｜02-8522-8689",
+      "socialImages": [
+        "assets/00c17c2b-24ef-41c7-97f9-a68e735c0f85.jpg",
+        "assets/c5b5d016-de7b-4ab5-b5d3-06e921921e97.jpg",
+        "assets/047170f8-50ee-454b-9255-2ba02739a3af.jpg",
+        "assets/6d9878c5-4219-42fc-8ac4-6d7ae9b316dc.jpg"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
