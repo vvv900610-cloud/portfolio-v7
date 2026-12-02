@@ -10,66 +10,6 @@
   },
   "projects": [
     {
-      "id": "p17956581396424aft",
-      "title": "2026 台北新車暨新能源車大展",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/760aaf13-1dec-459c-85dd-06609f9ef29e.jpg",
-      "gallery": [
-        "assets/d09ea461-91f4-49fe-8b9f-01e5ea105eca.png"
-      ],
-      "hero": true,
-      "coverCaption": "",
-      "galleryCaptions": [
-        "A4 立牌 / 識別證 (AI模擬圖)"
-      ],
-      "heroImage": "assets/b814b975-95b6-42a8-99b0-ef9df5a06acd.jpg",
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": []
-    },
-    {
-      "id": "p1796197889639cszq",
-      "title": "EX30 上市發表會",
-      "titleEn": "",
-      "brand": "VOLVO",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/c46d861c-1679-43d2-a350-7e4db570bcb8.jpg",
-      "gallery": [
-        "assets/ddefc8ea-5348-461e-b565-973e53197b42.png",
-        "assets/4f3f4f51-740a-4a1d-bf6c-67333779a3e1.png"
-      ],
-      "hero": false,
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [],
-      "coverCaption": "",
-      "galleryCaptions": [
-        "闖關卡設計",
-        "落地立牌設計"
-      ],
-      "heroImage": ""
-    },
-    {
       "id": "p1796195388809pk4b",
       "title": "SWIFT 火力全開 烤肉之夜",
       "titleEn": "",
@@ -104,6 +44,70 @@
       "heroImage": ""
     },
     {
+      "id": "p17956581396424aft",
+      "title": "2026 台北新車暨新能源車大展",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/760aaf13-1dec-459c-85dd-06609f9ef29e.jpg",
+      "gallery": [
+        "assets/d09ea461-91f4-49fe-8b9f-01e5ea105eca.png"
+      ],
+      "hero": true,
+      "coverCaption": "",
+      "galleryCaptions": [
+        "A4 立牌 / 識別證 (AI模擬圖)"
+      ],
+      "heroImage": "assets/b814b975-95b6-42a8-99b0-ef9df5a06acd.jpg",
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": []
+    },
+    {
+      "id": "p17961998655311yin",
+      "title": "The New XC90 | 玩野生活露營去",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/2294cd07-d2ac-4ccf-9ed7-ff8199e3b493.jpg",
+      "gallery": [
+        "assets/36779e52-0993-4ccb-8604-d58eab55b4b0.png",
+        "assets/d224b8af-aedc-48aa-95c9-2036fddac464.png",
+        "assets/086cbca8-1454-4965-9afb-335e6530712c.png",
+        "assets/1f15508f-09bf-42c0-8090-e5fc8e6b53a8.png"
+      ],
+      "hero": false,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "A4 桌上立牌 (AI 模擬圖)",
+        "落地活動立牌設計 (AI 模擬圖)",
+        "活動手拿牌設計  (AI 模擬圖)",
+        "背板設計  (AI 模擬圖)"
+      ],
+      "heroImage": ""
+    },
+    {
       "id": "p17961969535433xfe",
       "title": "SHIFT88 x SUZUKI 改裝車展",
       "titleEn": "",
@@ -133,25 +137,35 @@
       "heroImage": "assets/6402f018-9967-4eb0-9b10-e12482e14fe2.jpg"
     },
     {
-      "id": "p1795658510417gniy",
-      "title": "e-VITARA x JIMNY 信義限定車展",
+      "id": "p1796197889639cszq",
+      "title": "EX30 上市發表會",
       "titleEn": "",
-      "brand": "SUZUKI",
+      "brand": "VOLVO",
       "category": "Campaign Design",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/336ad202-dfed-4911-b6b6-aa048a9ac961.jpg",
+      "cover": "assets/c46d861c-1679-43d2-a350-7e4db570bcb8.jpg",
       "gallery": [
-        "assets/073ecc71-d271-4fe4-b660-dd5612a136a5.png",
-        "assets/d63886cc-446f-41dc-bad7-85ea3651a0c4.png"
+        "assets/ddefc8ea-5348-461e-b565-973e53197b42.png",
+        "assets/4f3f4f51-740a-4a1d-bf6c-67333779a3e1.png"
       ],
-      "hero": true,
+      "hero": false,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
       "coverCaption": "",
       "galleryCaptions": [
-        "X展面設計 (AI模擬圖)",
-        "識別證 (AI模擬圖)"
+        "闖關卡設計",
+        "落地立牌設計"
       ],
-      "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
+      "heroImage": ""
     },
     {
       "id": "p17961868590568sie",
@@ -287,39 +301,25 @@
       "heroImage": ""
     },
     {
-      "id": "p17961998655311yin",
-      "title": "The New XC90 | 玩野生活露營去",
+      "id": "p1795658510417gniy",
+      "title": "e-VITARA x JIMNY 信義限定車展",
       "titleEn": "",
-      "brand": "VOLVO",
+      "brand": "SUZUKI",
       "category": "Campaign Design",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/2294cd07-d2ac-4ccf-9ed7-ff8199e3b493.jpg",
+      "cover": "assets/336ad202-dfed-4911-b6b6-aa048a9ac961.jpg",
       "gallery": [
-        "assets/36779e52-0993-4ccb-8604-d58eab55b4b0.png",
-        "assets/d224b8af-aedc-48aa-95c9-2036fddac464.png",
-        "assets/086cbca8-1454-4965-9afb-335e6530712c.png",
-        "assets/1f15508f-09bf-42c0-8090-e5fc8e6b53a8.png"
+        "assets/073ecc71-d271-4fe4-b660-dd5612a136a5.png",
+        "assets/d63886cc-446f-41dc-bad7-85ea3651a0c4.png"
       ],
-      "hero": false,
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [],
+      "hero": true,
       "coverCaption": "",
       "galleryCaptions": [
-        "A4 桌上立牌 (AI 模擬圖)",
-        "落地活動立牌設計 (AI 模擬圖)",
-        "活動手拿牌設計  (AI 模擬圖)",
-        "背板設計  (AI 模擬圖)"
+        "X展面設計 (AI模擬圖)",
+        "識別證 (AI模擬圖)"
       ],
-      "heroImage": ""
+      "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
     },
     {
       "id": "p1796192511517snlu",
