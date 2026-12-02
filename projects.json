@@ -10,6 +10,36 @@
   },
   "projects": [
     {
+      "id": "p1796211253514wsjx",
+      "title": "2025 VOLVO x SUZUKI 聯合車展",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/1d99349e-7827-4f24-b1fa-4873c654fb46.jpg",
+      "gallery": [
+        "assets/0e6893dd-571f-4203-b22d-aae0cd0e22b5.png"
+      ],
+      "hero": true,
+      "visible": true,
+      "printSeries": false,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "活動立牌設計 (AI 模擬圖)"
+      ],
+      "heroImage": "assets/b4c613d8-77c8-46b3-a210-75c4b17abf10.jpg"
+    },
+    {
       "id": "p1796195388809pk4b",
       "title": "SWIFT 火力全開 烤肉之夜",
       "titleEn": "",
@@ -40,6 +70,37 @@
         "SWFT 20 周年紀念貼紙",
         "A4 桌上立牌",
         ""
+      ],
+      "heroImage": ""
+    },
+    {
+      "id": "p1796197889639cszq",
+      "title": "EX30 上市發表會",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/c46d861c-1679-43d2-a350-7e4db570bcb8.jpg",
+      "gallery": [
+        "assets/ddefc8ea-5348-461e-b565-973e53197b42.png",
+        "assets/4f3f4f51-740a-4a1d-bf6c-67333779a3e1.png"
+      ],
+      "hero": false,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "闖關卡設計",
+        "落地立牌設計"
       ],
       "heroImage": ""
     },
@@ -104,66 +165,6 @@
         "落地活動立牌設計 (AI 模擬圖)",
         "活動手拿牌設計  (AI 模擬圖)",
         "背板設計  (AI 模擬圖)"
-      ],
-      "heroImage": ""
-    },
-    {
-      "id": "p17961969535433xfe",
-      "title": "SHIFT88 x SUZUKI 改裝車展",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/4d0cdcb5-786a-4664-9ea8-3f2ff0451ce0.jpg",
-      "gallery": [
-        "assets/29856b3c-16d3-4011-9b3c-7c52e690a2f5.png"
-      ],
-      "hero": true,
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [],
-      "coverCaption": "",
-      "galleryCaptions": [
-        "背板設計 (AI模擬圖)"
-      ],
-      "heroImage": "assets/6402f018-9967-4eb0-9b10-e12482e14fe2.jpg"
-    },
-    {
-      "id": "p1796197889639cszq",
-      "title": "EX30 上市發表會",
-      "titleEn": "",
-      "brand": "VOLVO",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/c46d861c-1679-43d2-a350-7e4db570bcb8.jpg",
-      "gallery": [
-        "assets/ddefc8ea-5348-461e-b565-973e53197b42.png",
-        "assets/4f3f4f51-740a-4a1d-bf6c-67333779a3e1.png"
-      ],
-      "hero": false,
-      "visible": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [],
-      "coverCaption": "",
-      "galleryCaptions": [
-        "闖關卡設計",
-        "落地立牌設計"
       ],
       "heroImage": ""
     },
@@ -301,25 +302,33 @@
       "heroImage": ""
     },
     {
-      "id": "p1795658510417gniy",
-      "title": "e-VITARA x JIMNY 信義限定車展",
+      "id": "p17961969535433xfe",
+      "title": "SHIFT88 x SUZUKI 改裝車展",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Campaign Design",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/336ad202-dfed-4911-b6b6-aa048a9ac961.jpg",
+      "cover": "assets/4d0cdcb5-786a-4664-9ea8-3f2ff0451ce0.jpg",
       "gallery": [
-        "assets/073ecc71-d271-4fe4-b660-dd5612a136a5.png",
-        "assets/d63886cc-446f-41dc-bad7-85ea3651a0c4.png"
+        "assets/29856b3c-16d3-4011-9b3c-7c52e690a2f5.png"
       ],
       "hero": true,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
       "coverCaption": "",
       "galleryCaptions": [
-        "X展面設計 (AI模擬圖)",
-        "識別證 (AI模擬圖)"
+        "背板設計 (AI模擬圖)"
       ],
-      "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
+      "heroImage": "assets/6402f018-9967-4eb0-9b10-e12482e14fe2.jpg"
     },
     {
       "id": "p1796192511517snlu",
@@ -385,6 +394,27 @@
       "visible": true
     },
     {
+      "id": "p1795658510417gniy",
+      "title": "e-VITARA x JIMNY 信義限定車展",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/336ad202-dfed-4911-b6b6-aa048a9ac961.jpg",
+      "gallery": [
+        "assets/073ecc71-d271-4fe4-b660-dd5612a136a5.png",
+        "assets/d63886cc-446f-41dc-bad7-85ea3651a0c4.png"
+      ],
+      "hero": true,
+      "coverCaption": "",
+      "galleryCaptions": [
+        "X展面設計 (AI模擬圖)",
+        "識別證 (AI模擬圖)"
+      ],
+      "heroImage": "assets/db931780-9e46-40bc-b764-1fe9a5b918ab.jpg"
+    },
+    {
       "id": "p17956591021722lnr",
       "title": "2025 MIZUNO 美津濃 馬拉松接力賽 突破自我",
       "titleEn": "",
@@ -413,25 +443,6 @@
       "socialAvatar": "",
       "socialText": "",
       "socialImages": []
-    },
-    {
-      "id": "p1796185663851mu57",
-      "title": "2026 基隆潮境海灣節",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "assets/1b2940bc-00e6-4fce-a83f-556e92c715a0.jpg",
-      "gallery": [
-        "assets/860c4ef1-f101-44cd-8c68-db8b7e68af27.png"
-      ],
-      "hero": true,
-      "coverCaption": "",
-      "galleryCaptions": [
-        "X展面設計 (AI模擬圖)"
-      ],
-      "heroImage": "assets/fc4a1361-8386-4657-9af5-e9f16d3076ca.jpg"
     },
     {
       "id": "p1796203669805ywmk",
@@ -597,34 +608,23 @@
       "heroImage": ""
     },
     {
-      "id": "p1796211253514wsjx",
-      "title": "2025 VOLVO x SUZUKI 聯合車展",
+      "id": "p1796185663851mu57",
+      "title": "2026 基隆潮境海灣節",
       "titleEn": "",
-      "brand": "VOLVO",
+      "brand": "SUZUKI",
       "category": "Campaign Design",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/1d99349e-7827-4f24-b1fa-4873c654fb46.jpg",
+      "cover": "assets/1b2940bc-00e6-4fce-a83f-556e92c715a0.jpg",
       "gallery": [
-        "assets/0e6893dd-571f-4203-b22d-aae0cd0e22b5.png"
+        "assets/860c4ef1-f101-44cd-8c68-db8b7e68af27.png"
       ],
       "hero": true,
-      "visible": true,
-      "printSeries": false,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [],
       "coverCaption": "",
       "galleryCaptions": [
-        "活動立牌設計 (AI 模擬圖)"
+        "X展面設計 (AI模擬圖)"
       ],
-      "heroImage": "assets/b4c613d8-77c8-46b3-a210-75c4b17abf10.jpg"
+      "heroImage": "assets/fc4a1361-8386-4657-9af5-e9f16d3076ca.jpg"
     },
     {
       "id": "p1796212020458nb2w",
