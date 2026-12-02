@@ -559,6 +559,42 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p1796210879918kqpn",
+      "title": "商品文宣",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Event & Print",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [
+        "assets/4c813ce2-b962-40e1-b9d3-50eff3b878b7.jpg",
+        "assets/db1b3e6a-9d66-40ff-b32a-3aa01d70b345.jpg",
+        "assets/aab3e329-2119-4d59-ba7e-98462d22fb10.jpg",
+        "assets/88eb5a0a-eaa6-42b1-87ba-fda16c10c24f.jpg",
+        "assets/63ad953e-f5c2-419e-9b3d-2f5fc20ad1bd.jpg",
+        "assets/fa391a89-5263-4be4-94f0-e421efaf3716.jpg",
+        "assets/968da88b-085f-4f0e-8ebc-23e9b7d39f68.jpg"
+      ],
+      "hero": false,
+      "visible": true,
+      "printSeries": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
