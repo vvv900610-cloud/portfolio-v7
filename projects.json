@@ -271,62 +271,6 @@
       "heroImage": ""
     },
     {
-      "id": "p1796193155423w7zt",
-      "title": "選單設計提案一",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Social & Digital",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false,
-      "socialLayout": "auto",
-      "socialFormat": "line",
-      "lineType": "menu",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [
-        "assets/e298a595-76d0-4b8d-9f52-a72257e18539.jpg"
-      ],
-      "coverCaption": "",
-      "galleryCaptions": [
-        ""
-      ],
-      "heroImage": ""
-    },
-    {
-      "id": "p1796193329481kfug",
-      "title": "選單設計提案二",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Social & Digital",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false,
-      "socialLayout": "auto",
-      "socialFormat": "line",
-      "lineType": "menu",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [
-        "assets/67bb192c-dc42-4cf0-8314-b6fd1a3317dc.jpg"
-      ],
-      "coverCaption": "",
-      "galleryCaptions": [
-        ""
-      ],
-      "heroImage": ""
-    },
-    {
       "id": "p17961933728300b3g",
       "title": "多頁廣告設定",
       "titleEn": "",
@@ -339,25 +283,24 @@
       "hero": false,
       "socialLayout": "auto",
       "socialFormat": "line",
-      "lineType": "image",
+      "lineType": "screenshot",
       "lineMenuSize": "large",
       "lineMenuTitle": "圖文選單",
       "socialName": "",
       "socialAvatar": "",
       "socialText": "",
       "socialImages": [
-        "assets/3ed469d0-1caf-4289-9c5a-20e7a98182cb.png",
-        "assets/597054b2-bc90-4833-a725-91d7eded5349.png",
-        "assets/020a166f-0e19-4e59-ad88-a11e1e9199b0.png",
-        "assets/b58dbe14-1245-4ddc-a26b-fe13990f38aa.png",
-        "assets/00661dcf-48e8-4728-a614-305418194a85.png",
-        "assets/8ef024ef-baa5-4479-9ef0-a683b9c4e652.png"
+        "assets/8b04fb51-b80d-4a51-b422-64854e9afee7.jpg",
+        "assets/4c56fcf8-4f06-4656-9f0d-b5a6b41bd690.jpg",
+        "assets/bede6117-47f3-4381-9710-ac3cf318be20.jpg",
+        "assets/05c59827-52ba-4515-a242-c4d8e52d37b1.jpg"
       ],
       "coverCaption": "",
       "galleryCaptions": [
         ""
       ],
-      "heroImage": ""
+      "heroImage": "",
+      "visible": true
     }
   ]
 }
