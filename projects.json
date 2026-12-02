@@ -532,7 +532,10 @@
       "description": "",
       "descriptionEn": "",
       "cover": "",
-      "gallery": [],
+      "gallery": [
+        "assets/e12cc31e-74fc-4b59-b7d3-788460fa5d90.png",
+        "assets/8776b239-6026-490d-aa0c-c6d93b6ded5d.png"
+      ],
       "hero": false,
       "visible": true,
       "printSeries": true,
@@ -549,7 +552,7 @@
       "galleryCaptions": [
         ""
       ],
-      "heroImage": "assets/52131137-68d7-437e-a90c-c6da45363e69.png"
+      "heroImage": ""
     }
   ]
 }
