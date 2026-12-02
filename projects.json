@@ -287,6 +287,41 @@
       "heroImage": ""
     },
     {
+      "id": "p17961998655311yin",
+      "title": "The New XC90 | 玩野生活露營去",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/2294cd07-d2ac-4ccf-9ed7-ff8199e3b493.jpg",
+      "gallery": [
+        "assets/36779e52-0993-4ccb-8604-d58eab55b4b0.png",
+        "assets/d224b8af-aedc-48aa-95c9-2036fddac464.png",
+        "assets/086cbca8-1454-4965-9afb-335e6530712c.png",
+        "assets/1f15508f-09bf-42c0-8090-e5fc8e6b53a8.png"
+      ],
+      "hero": false,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "A4 桌上立牌 (AI 模擬圖)",
+        "落地活動立牌設計 (AI 模擬圖)",
+        "活動手拿牌設計  (AI 模擬圖)",
+        "背板設計  (AI 模擬圖)"
+      ],
+      "heroImage": ""
+    },
+    {
       "id": "p1796192511517snlu",
       "title": "【 SUZUKI 凱騰鈴木｜JIMNY × TOMICA 55th 當經典遇上海岸線】",
       "titleEn": "",
@@ -451,6 +486,18 @@
         ""
       ],
       "heroImage": "assets/81f05940-d240-454a-9658-128a94b7b6a4.jpg"
+    },
+    {
+      "id": "p1796199774654ezlz",
+      "title": "未命名作品",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false
     }
   ]
 }
