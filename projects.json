@@ -595,6 +595,36 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p1796211253514wsjx",
+      "title": "2025 VOLVO x SUZUKI 聯合車展",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/1d99349e-7827-4f24-b1fa-4873c654fb46.jpg",
+      "gallery": [
+        "assets/0e6893dd-571f-4203-b22d-aae0cd0e22b5.png"
+      ],
+      "hero": true,
+      "visible": true,
+      "printSeries": false,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "活動立牌設計 (AI 模擬圖)"
+      ],
+      "heroImage": "assets/b4c613d8-77c8-46b3-a210-75c4b17abf10.jpg"
     }
   ]
 }
