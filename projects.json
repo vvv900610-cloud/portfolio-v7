@@ -189,6 +189,43 @@
       ],
       "heroImage": "",
       "socialLayout": "vertical"
+    },
+    {
+      "id": "p1796190911372gfu7",
+      "title": "Line@選單設計",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Social & Digital",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "socialLayout": "auto",
+      "socialFormat": "line",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [
+        "assets/f4008a2c-10fa-4b19-ada4-278633435c41.jpg"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
+    },
+    {
+      "id": "p1796191055077x5zo",
+      "title": "未命名作品",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false
     }
   ]
 }
