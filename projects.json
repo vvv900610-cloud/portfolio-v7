@@ -625,6 +625,36 @@
         "活動立牌設計 (AI 模擬圖)"
       ],
       "heroImage": "assets/b4c613d8-77c8-46b3-a210-75c4b17abf10.jpg"
+    },
+    {
+      "id": "p1796212020458nb2w",
+      "title": "2026新年特輯",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Social & Digital",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "visible": true,
+      "printSeries": false,
+      "socialLayout": "auto",
+      "socialFormat": "carousel",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [
+        "assets/104c0d35-9501-4337-8f86-d7e12dee99a9.jpg"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
