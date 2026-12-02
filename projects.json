@@ -236,6 +236,37 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p1796192511517snlu",
+      "title": "【 SUZUKI 凱騰鈴木｜JIMNY × TOMICA 55th 當經典遇上海岸線】",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Social & Digital",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "socialLayout": "vertical",
+      "socialFormat": "multi",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "【 SUZUKI 凱騰鈴木｜JIMNY × TOMICA 55th 當經典遇上海岸線】\n當經典遇上海岸線\u000b55th TOMICA × JIMNY 聯名版正式登場\n以標誌性配色致敬 TOMICA 55 週年\n搭載 JIMNY 招牌 4WD 實力\n不論城市街道還是沙灘小徑都輕鬆駕馭\n開著 JIMNY 去海邊\n不是為了挑戰極限\n只是想多一點生活的空氣、多一點浪聲陪伴\n立即到展間體驗感受聯名魅力\n開啟你的海邊悠遊時光",
+      "socialImages": [
+        "assets/e349ef29-3222-4ad5-b917-34b6c42c8b5d.jpg",
+        "assets/1a0a76c3-ae71-4cf9-95fa-5b0357d5aace.jpg",
+        "assets/07f0b239-5086-402d-8fae-1f513628b20d.jpg",
+        "assets/cc18eb7e-1bbe-4327-a2a5-6699ed8101a4.jpg"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
