@@ -1033,31 +1033,20 @@
       "hero": false
     },
     {
-      "id": "p1796218109573pkvq",
-      "title": "貼圖設計",
+      "id": "p1796218626780gdmx",
+      "title": "吉祥物設計",
       "titleEn": "",
-      "brand": "SUZUKI",
+      "brand": "Panasonic",
       "category": "Typography & Visual Exploration",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/f5e61da9-3b8b-4cdd-961c-c2e018fd0875.png",
+      "cover": "",
       "gallery": [
-        "assets/976ed1c9-4024-4556-8263-51d797ee72d4.png",
-        "assets/bfe9f5fa-b0d6-4a57-afb2-9a2870c59d08.png",
-        "assets/f7186289-10d8-4ecb-a469-589c967ff0ba.png",
-        "assets/97d640df-03d3-485f-aaa6-4a474a6d31e0.png",
-        "assets/e3e22c76-26f1-499b-89bb-c2be6ec70768.png",
-        "assets/5c563c54-1463-4a70-8e2a-2ad44921f780.png",
-        "assets/c921e238-cfaa-464d-becc-7c0d7c4b3da4.png",
-        "assets/afe9a986-f49b-428f-843b-6caa44fc681a.png",
-        "assets/865d0c36-7621-4626-994b-2cf48231dc38.png",
-        "assets/6e45312e-a09c-4153-997b-f67cfbc16d2d.png",
-        "assets/a49983a4-b830-4bfb-8a5f-e3acf72db569.png",
-        "assets/2dad399a-9f74-43cb-a4d7-95b66eac3e3b.png",
-        "assets/8740feae-09c5-4869-bf8d-38c6b97477c5.png",
-        "assets/d2f5290f-7505-40c9-b7bf-7c7d43b5ef2f.png",
-        "assets/ffd1191e-8d82-48d7-9204-30fbd931d889.png",
-        "assets/5a0a754b-8aed-4893-80aa-09bbf8330fc0.png"
+        "assets/ea6efe6b-7cd8-4a6e-8967-71945e282f03.jpg",
+        "assets/a1d8e69b-85e7-4c11-8bd1-660c06c15269.jpg",
+        "assets/20ac99ef-a6d3-484d-b113-0e22c7f10dc4.jpg",
+        "assets/74a936d2-81ad-4d1a-860e-56fb02c59e82.jpg",
+        "assets/2d3770f1-2db8-4a02-b085-74b431864d2f.jpg"
       ],
       "hero": false,
       "fbPosts": [
@@ -1084,8 +1073,8 @@
       "heroImage": ""
     },
     {
-      "id": "p1796218626780gdmx",
-      "title": "吉祥物設計",
+      "id": "p1796218725229d1cj",
+      "title": "貼圖設計",
       "titleEn": "",
       "brand": "Panasonic",
       "category": "Typography & Visual Exploration",
@@ -1093,11 +1082,15 @@
       "descriptionEn": "",
       "cover": "",
       "gallery": [
-        "assets/ea6efe6b-7cd8-4a6e-8967-71945e282f03.jpg",
-        "assets/a1d8e69b-85e7-4c11-8bd1-660c06c15269.jpg",
-        "assets/20ac99ef-a6d3-484d-b113-0e22c7f10dc4.jpg",
-        "assets/74a936d2-81ad-4d1a-860e-56fb02c59e82.jpg",
-        "assets/2d3770f1-2db8-4a02-b085-74b431864d2f.jpg"
+        "assets/13b602ce-3362-4ab4-9ded-c0aeb3b44d72.png",
+        "assets/1830191a-90f0-4e2e-8cf2-0af062f5c0df.png",
+        "assets/5f10f5d3-4be1-4e0a-87f5-fe85ae40e3c5.png",
+        "assets/1636b3d2-2688-4561-897d-81e521be7daf.png",
+        "assets/4fcda1a6-be87-4009-9a30-c27b3002bf43.png",
+        "assets/20a50254-7148-45ab-824a-2ed34ef90d84.png",
+        "assets/4065cddf-cb0a-4622-9465-b142a2951029.png",
+        "assets/2990ea27-d3e5-4b18-99f9-1ee3801879c8.png",
+        "assets/29bb0681-4bbb-4369-aa0c-b6a40ec1f208.png"
       ],
       "hero": false,
       "fbPosts": [
