@@ -267,6 +267,34 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p1796193155423w7zt",
+      "title": "選單設計提案一",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Social & Digital",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "socialLayout": "auto",
+      "socialFormat": "line",
+      "lineType": "menu",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [
+        "assets/e298a595-76d0-4b8d-9f52-a72257e18539.jpg"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
