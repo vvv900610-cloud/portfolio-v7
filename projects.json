@@ -1,13 +1,25 @@
 {
   "settings": {
-    "aboutZh": "喜歡設計，也喜歡透過不同的方式，讓平凡的事物多一點不一樣。\n平時的創作以品牌視覺、社群設計及印刷品為主，享受從一個想法開始，慢慢整理、嘗試，直到它成為一件完整作品的過程。\n希望自己的設計不只是好看，也能讓人感受到其中想傳達的訊息。\n這裡記錄著我的作品，也記錄著我在設計路上的每一次嘗試與成長。",
-    "email": "",
+    "aboutZh": "喜歡設計，也喜歡透過不同的方式，讓平凡的事物多一點不一樣。",
+    "email": "vvv900610@gmail.com",
     "heroRatio": "16:9",
     "heroFit": "cover",
     "heroPosition": 50,
     "autoplay": true,
     "interval": 4000,
-    "englishFont": "Inter"
+    "englishFont": "Inter",
+    "siteName": "VISUAL DESIGN",
+    "browserTitle": "個人視覺設計作品集｜Design Portfolio",
+    "siteHeadline": "A Visual Journey.",
+    "siteSubtitle": "用設計記錄想法，讓創意成為日常",
+    "navWork": "Selected Works",
+    "navAbout": "About Me",
+    "navContact": "Contact Me",
+    "instagram": "",
+    "facebook": "",
+    "behance": "",
+    "lineContact": "",
+    "copyright": "© 2026 Visual Design Portfolio. All Rights Reserved. 作品僅供設計成果展示，未經授權請勿轉載或使用。"
   },
   "projects": [
     {
