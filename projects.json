@@ -320,6 +320,40 @@
       ],
       "heroImage": "",
       "visible": true
+    },
+    {
+      "id": "p1796195388809pk4b",
+      "title": "SWIFT 火力全開 烤肉之夜",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "為了慶祝 SWIFT 20 周年，邀請 SWIFT 車主回廠烤肉",
+      "descriptionEn": "",
+      "cover": "assets/56fe222b-0f0b-4879-8ef2-58e94a9c8eb0.jpg",
+      "gallery": [
+        "assets/4d1bf252-7b7f-482a-8a32-8ef3d0b1bfc5.png",
+        "assets/8422a84c-e1f7-4445-8350-be2941399bb0.png",
+        "assets/7fb4beda-9078-4e2e-8f39-bdbad749c713.png"
+      ],
+      "hero": false,
+      "visible": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "集點卡 / 折價券",
+        "SWFT 20 周年紀念貼紙",
+        "A4 桌上立牌",
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
