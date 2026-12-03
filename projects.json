@@ -1213,6 +1213,69 @@
         "獎狀設計"
       ],
       "heroImage": "assets/8fe5cd8f-14fb-4638-8804-063525f6426a.jpg"
+    },
+    {
+      "id": "p17962691003507eg2",
+      "title": "未命名作品",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false
+    },
+    {
+      "id": "p17962691673108cjy",
+      "title": "車主護照",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Event & Print",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "bookPages": [
+        "assets/9683a40f-0652-4c58-abf5-aadc45e2da7b.jpg",
+        "assets/514aca46-936b-4556-b0ac-380fddef09eb.jpg",
+        "assets/0a31c065-c48f-42f2-91ef-87c308411241.jpg",
+        "assets/798a9aaf-bfda-4d13-9e74-ad1983448625.jpg",
+        "assets/701149a6-1fd0-406c-a3b1-c60f571bff78.jpg",
+        "assets/ed9c13a6-f92b-484f-8e26-de9f8faac832.jpg",
+        "assets/e361abe8-bb2b-4c22-9f47-ceb752df8b01.jpg",
+        "assets/e6e4ff74-cf4b-42ff-a78a-fcb0a0972ce5.jpg",
+        "assets/4b4a20f8-ac78-4803-9bdf-29b756cb999d.jpg",
+        "assets/ef730a29-f84a-4f3a-bdcf-ab8ecb5d894c.jpg",
+        "assets/064041d4-e4f2-4e4c-8646-7e9d6ee1762b.jpg",
+        "assets/be71771d-0dd2-4f27-ba40-9805ca0d335d.jpg"
+      ],
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
+      "visible": true,
+      "printSeries": false,
+      "bookMode": true,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
