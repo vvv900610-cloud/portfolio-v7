@@ -197,14 +197,32 @@
       "gallery": [
         "assets/b36afbc1-08f7-4da9-b574-09392bd894db.png",
         "assets/8a742ea0-0156-46d2-9bc2-9ecdd29f3e51.png",
-        "assets/953beaab-2ed6-4bbc-a80d-345d860d27a6.png"
+        "assets/953beaab-2ed6-4bbc-a80d-345d860d27a6.png",
+        "assets/3ebd80bd-b266-479c-9522-4f372100bbeb.png"
       ],
       "hero": true,
       "coverCaption": "凱銳食在行 企劃LOGO設計",
       "galleryCaptions": [
         ""
       ],
-      "heroImage": ""
+      "heroImage": "",
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
+      "visible": true,
+      "printSeries": false,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": []
     },
     {
       "id": "p1796212020458nb2w",
