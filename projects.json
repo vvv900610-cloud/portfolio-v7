@@ -1,6 +1,6 @@
 {
   "settings": {
-    "aboutZh": "喜歡設計，也喜歡透過不同的方式，讓平凡的事物多一點不一樣。",
+    "aboutZh": "我是 Jin，主要從事品牌視覺、社群廣告及平面設計\n喜歡探索不同的視覺語言，在理性構成與感性美學之間尋找平衡\n希望透過這裡的作品，讓你更認識我的設計方式，也期待有機會一起完成有趣的作品 !",
     "email": "vvv900610@gmail.com",
     "heroRatio": "16:9",
     "heroFit": "cover",
@@ -10,16 +10,20 @@
     "englishFont": "Inter",
     "siteName": "VISUAL DESIGN",
     "browserTitle": "個人視覺設計作品集｜Design Portfolio",
-    "siteHeadline": "A Visual Journey.",
+    "siteHeadline": "",
     "siteSubtitle": "用設計記錄想法，讓創意成為日常",
-    "navWork": "Selected Works",
-    "navAbout": "About Me",
-    "navContact": "Contact Me",
+    "navWork": "",
+    "navAbout": "",
+    "navContact": "",
     "instagram": "",
     "facebook": "",
     "behance": "",
     "lineContact": "",
-    "copyright": "© 2026 Visual Design Portfolio. All Rights Reserved. 作品僅供設計成果展示，未經授權請勿轉載或使用。"
+    "copyright": "© 2026 Visual Design Portfolio. All Rights Reserved. 作品僅供設計成果展示，未經授權請勿轉載或使用。",
+    "aboutHeadline": "",
+    "aboutPhoto": "",
+    "copyrightName": "",
+    "rightsNotice": "© 2026 Visual Design Portfolio. All Rights Reserved.\n本網站僅供個人設計作品集展示，相關品牌商標及素材之權利歸原權利人所有，未經授權請勿轉載或使用。"
   },
   "projects": [
     {
