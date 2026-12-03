@@ -1133,6 +1133,44 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p17962632126166c99",
+      "title": "禮贈品",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Event & Print",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [
+        "assets/55c1b448-2a64-4025-bcd6-867c46751b0c.png",
+        "assets/0be6e6be-05d1-4475-a0f9-699117dc1d61.png"
+      ],
+      "hero": false,
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
+      "visible": true,
+      "printSeries": true,
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "JVOC 維京車隊漁夫帽",
+        "SUZUKI 硅藻土吸水杯墊"
+      ],
+      "heroImage": ""
     }
   ]
 }
