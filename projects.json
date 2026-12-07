@@ -485,38 +485,6 @@
       "printSeries": false
     },
     {
-      "id": "p17961933728300b3g",
-      "title": "多頁廣告設定",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Social & Digital",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false,
-      "socialLayout": "auto",
-      "socialFormat": "line",
-      "lineType": "screenshot",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [
-        "assets/8b04fb51-b80d-4a51-b422-64854e9afee7.jpg",
-        "assets/4c56fcf8-4f06-4656-9f0d-b5a6b41bd690.jpg",
-        "assets/bede6117-47f3-4381-9710-ac3cf318be20.jpg",
-        "assets/05c59827-52ba-4515-a242-c4d8e52d37b1.jpg"
-      ],
-      "coverCaption": "",
-      "galleryCaptions": [
-        ""
-      ],
-      "heroImage": "",
-      "visible": true
-    },
-    {
       "id": "p1795658510417gniy",
       "title": "e-VITARA x JIMNY 信義限定車展",
       "titleEn": "",
@@ -744,21 +712,41 @@
       ]
     },
     {
-      "id": "p17962045639512enq",
-      "title": "明信片",
+      "id": "p17962691673108cjy",
+      "title": "車主護照",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Event & Print",
       "description": "",
       "descriptionEn": "",
-      "cover": "",
-      "gallery": [
-        "assets/9a19fed0-34e0-4fde-a5f1-762f02064999.png",
-        "assets/4ddf317f-4235-4b9f-a084-dd8bc71d3853.png"
-      ],
+      "cover": "assets/02e99814-7244-4e51-b37c-e755a46fb5ad.jpg",
+      "gallery": [],
       "hero": false,
+      "bookPages": [
+        "assets/9683a40f-0652-4c58-abf5-aadc45e2da7b.jpg",
+        "assets/514aca46-936b-4556-b0ac-380fddef09eb.jpg",
+        "assets/0a31c065-c48f-42f2-91ef-87c308411241.jpg",
+        "assets/798a9aaf-bfda-4d13-9e74-ad1983448625.jpg",
+        "assets/701149a6-1fd0-406c-a3b1-c60f571bff78.jpg",
+        "assets/ed9c13a6-f92b-484f-8e26-de9f8faac832.jpg",
+        "assets/e361abe8-bb2b-4c22-9f47-ceb752df8b01.jpg",
+        "assets/e6e4ff74-cf4b-42ff-a78a-fcb0a0972ce5.jpg",
+        "assets/4b4a20f8-ac78-4803-9bdf-29b756cb999d.jpg",
+        "assets/ef730a29-f84a-4f3a-bdcf-ab8ecb5d894c.jpg",
+        "assets/064041d4-e4f2-4e4c-8646-7e9d6ee1762b.jpg",
+        "assets/be71771d-0dd2-4f27-ba40-9805ca0d335d.jpg"
+      ],
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
       "visible": true,
-      "printSeries": true,
+      "printSeries": false,
+      "bookMode": true,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
@@ -1135,8 +1123,8 @@
       "heroImage": ""
     },
     {
-      "id": "p17962632126166c99",
-      "title": "禮贈品",
+      "id": "p17962045639512enq",
+      "title": "明信片",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Event & Print",
@@ -1144,17 +1132,10 @@
       "descriptionEn": "",
       "cover": "",
       "gallery": [
-        "assets/55c1b448-2a64-4025-bcd6-867c46751b0c.png",
-        "assets/0be6e6be-05d1-4475-a0f9-699117dc1d61.png",
-        "assets/ab49bcb8-5797-4236-a27a-31e85bcd2146.png"
+        "assets/9a19fed0-34e0-4fde-a5f1-762f02064999.png",
+        "assets/4ddf317f-4235-4b9f-a084-dd8bc71d3853.png"
       ],
       "hero": false,
-      "fbPosts": [
-        {
-          "images": [],
-          "text": ""
-        }
-      ],
       "visible": true,
       "printSeries": true,
       "socialLayout": "auto",
@@ -1168,9 +1149,7 @@
       "socialImages": [],
       "coverCaption": "",
       "galleryCaptions": [
-        "JVOC 維京車隊漁夫帽 (AI 模擬圖)",
-        "SUZUKI 硅藻土吸水杯墊 (AI 模擬圖)",
-        "SUZUKI 圓扇設計 (AI 模擬圖)"
+        ""
       ],
       "heroImage": ""
     },
@@ -1212,45 +1191,27 @@
         "頁尾設計",
         "獎狀設計"
       ],
-      "heroImage": "assets/8fe5cd8f-14fb-4638-8804-063525f6426a.jpg"
+      "heroImage": "assets/8fe5cd8f-14fb-4638-8804-063525f6426a.jpg",
+      "bookPages": [],
+      "bookMode": false,
+      "bookDirection": "ltr",
+      "bookFormat": "single"
     },
     {
-      "id": "p17962691003507eg2",
-      "title": "未命名作品",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Campaign Design",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [],
-      "hero": false
-    },
-    {
-      "id": "p17962691673108cjy",
-      "title": "車主護照",
+      "id": "p17962632126166c99",
+      "title": "禮贈品",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Event & Print",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/02e99814-7244-4e51-b37c-e755a46fb5ad.jpg",
-      "gallery": [],
-      "hero": false,
-      "bookPages": [
-        "assets/9683a40f-0652-4c58-abf5-aadc45e2da7b.jpg",
-        "assets/514aca46-936b-4556-b0ac-380fddef09eb.jpg",
-        "assets/0a31c065-c48f-42f2-91ef-87c308411241.jpg",
-        "assets/798a9aaf-bfda-4d13-9e74-ad1983448625.jpg",
-        "assets/701149a6-1fd0-406c-a3b1-c60f571bff78.jpg",
-        "assets/ed9c13a6-f92b-484f-8e26-de9f8faac832.jpg",
-        "assets/e361abe8-bb2b-4c22-9f47-ceb752df8b01.jpg",
-        "assets/e6e4ff74-cf4b-42ff-a78a-fcb0a0972ce5.jpg",
-        "assets/4b4a20f8-ac78-4803-9bdf-29b756cb999d.jpg",
-        "assets/ef730a29-f84a-4f3a-bdcf-ab8ecb5d894c.jpg",
-        "assets/064041d4-e4f2-4e4c-8646-7e9d6ee1762b.jpg",
-        "assets/be71771d-0dd2-4f27-ba40-9805ca0d335d.jpg"
+      "cover": "",
+      "gallery": [
+        "assets/55c1b448-2a64-4025-bcd6-867c46751b0c.png",
+        "assets/0be6e6be-05d1-4475-a0f9-699117dc1d61.png",
+        "assets/ab49bcb8-5797-4236-a27a-31e85bcd2146.png"
       ],
+      "hero": false,
       "fbPosts": [
         {
           "images": [],
@@ -1258,10 +1219,7 @@
         }
       ],
       "visible": true,
-      "printSeries": false,
-      "bookMode": true,
-      "bookDirection": "ltr",
-      "bookFormat": "single",
+      "printSeries": true,
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
@@ -1271,6 +1229,51 @@
       "socialAvatar": "",
       "socialText": "",
       "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "JVOC 維京車隊漁夫帽 (AI 模擬圖)",
+        "SUZUKI 硅藻土吸水杯墊 (AI 模擬圖)",
+        "SUZUKI 圓扇設計 (AI 模擬圖)"
+      ],
+      "heroImage": ""
+    },
+    {
+      "id": "p1796611065202qnls",
+      "title": "SUZUKI 多頁廣告設定",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Social & Digital",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "bookPages": [],
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
+      "visible": true,
+      "printSeries": false,
+      "bookMode": false,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
+      "socialLayout": "auto",
+      "socialFormat": "line",
+      "lineType": "screenshot",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [
+        "assets/4a8529bd-c985-475f-8d15-2e9800aa8994.jpg",
+        "assets/af0acae5-65c1-4371-a22a-067fc7714b3b.jpg",
+        "assets/259d6c61-c7c1-456e-84c5-7d2343d47cf0.jpg",
+        "assets/9c8649ae-d838-4642-b81c-4d2d07bc5fec.jpg"
+      ],
       "coverCaption": "",
       "galleryCaptions": [
         ""
