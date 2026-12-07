@@ -10,7 +10,7 @@
     "englishFont": "Inter",
     "siteName": "VISUAL DESIGN",
     "browserTitle": "個人視覺設計作品集｜Design Portfolio",
-    "siteHeadline": "",
+    "siteHeadline": "Make Ideas Visible.",
     "siteSubtitle": "用設計記錄想法，讓創意成為日常",
     "navWork": "",
     "navAbout": "",
@@ -1420,6 +1420,18 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p1796613309224mm5l",
+      "title": "未命名作品",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Campaign Design",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false
     }
   ]
 }
