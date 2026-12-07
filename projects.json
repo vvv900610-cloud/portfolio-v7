@@ -1279,6 +1279,48 @@
         ""
       ],
       "heroImage": ""
+    },
+    {
+      "id": "p1796611388947td24",
+      "title": "VOLVO 多頁廣告設置",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Social & Digital",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [],
+      "hero": false,
+      "bookPages": [],
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
+      "visible": true,
+      "printSeries": false,
+      "bookMode": false,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
+      "socialLayout": "auto",
+      "socialFormat": "line",
+      "lineType": "screenshot",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [
+        "assets/5e8fc986-d69a-4e7c-bcd1-c9fdf1fefc0a.jpg",
+        "assets/ef4bde8f-6834-418a-9064-44d73878ac01.jpg",
+        "assets/9e703fb7-8795-487c-9472-f27bbf0ac566.jpg"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
