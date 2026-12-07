@@ -1588,6 +1588,55 @@
       "lineType": "image",
       "lineMenuSize": "large",
       "lineMenuTitle": "圖文選單"
+    },
+    {
+      "id": "p1796615855569ow7i",
+      "title": "春酒視覺設計",
+      "titleEn": "",
+      "brand": "SUZUKI",
+      "category": "Typography & Visual Exploration",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "",
+      "gallery": [
+        "assets/12cf969a-414c-43c9-afef-89db35f9f787.jpg",
+        "assets/250c8be7-e0a1-45da-a93b-e8b9fb7703ca.jpg",
+        "assets/51b2897c-628f-4b83-bec5-52b091bacfa5.jpg",
+        "assets/528f4f97-6881-46a2-8a35-146c6cb50a7a.jpg",
+        "assets/73e15cec-d84f-42b9-9965-b4ab21e90503.jpg",
+        "assets/052fb399-f023-4db5-99bb-5f6f4c49cb89.jpg"
+      ],
+      "hero": false,
+      "bookPages": [],
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
+      "visible": true,
+      "printSeries": true,
+      "bookMode": false,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
