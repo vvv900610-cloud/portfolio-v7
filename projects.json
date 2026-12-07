@@ -186,26 +186,24 @@
       "heroImage": ""
     },
     {
-      "id": "p17961868590568sie",
-      "title": "凱銳食在行",
+      "id": "p1796615855569ow7i",
+      "title": "春酒視覺設計",
       "titleEn": "",
-      "brand": "VOLVO",
+      "brand": "SUZUKI",
       "category": "Typography & Visual Exploration",
-      "description": "企劃LOGO設計\n以開 VOLVO 帶大家去吃美食為主題的企劃",
+      "description": "",
       "descriptionEn": "",
-      "cover": "assets/00eb47d4-592f-4449-93d3-095c315541b1.jpg",
+      "cover": "",
       "gallery": [
-        "assets/b36afbc1-08f7-4da9-b574-09392bd894db.png",
-        "assets/8a742ea0-0156-46d2-9bc2-9ecdd29f3e51.png",
-        "assets/953beaab-2ed6-4bbc-a80d-345d860d27a6.png",
-        "assets/3ebd80bd-b266-479c-9522-4f372100bbeb.png"
+        "assets/12cf969a-414c-43c9-afef-89db35f9f787.jpg",
+        "assets/250c8be7-e0a1-45da-a93b-e8b9fb7703ca.jpg",
+        "assets/51b2897c-628f-4b83-bec5-52b091bacfa5.jpg",
+        "assets/528f4f97-6881-46a2-8a35-146c6cb50a7a.jpg",
+        "assets/73e15cec-d84f-42b9-9965-b4ab21e90503.jpg",
+        "assets/052fb399-f023-4db5-99bb-5f6f4c49cb89.jpg"
       ],
-      "hero": true,
-      "coverCaption": "凱銳食在行 企劃LOGO設計",
-      "galleryCaptions": [
-        ""
-      ],
-      "heroImage": "",
+      "hero": false,
+      "bookPages": [],
       "fbPosts": [
         {
           "images": [],
@@ -213,7 +211,10 @@
         }
       ],
       "visible": true,
-      "printSeries": false,
+      "printSeries": true,
+      "bookMode": false,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
@@ -222,7 +223,12 @@
       "socialName": "",
       "socialAvatar": "",
       "socialText": "",
-      "socialImages": []
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     },
     {
       "id": "p17966150436862vwb",
@@ -1590,24 +1596,26 @@
       "lineMenuTitle": "圖文選單"
     },
     {
-      "id": "p1796615855569ow7i",
-      "title": "春酒視覺設計",
+      "id": "p17961868590568sie",
+      "title": "凱銳食在行",
       "titleEn": "",
-      "brand": "SUZUKI",
+      "brand": "VOLVO",
       "category": "Typography & Visual Exploration",
-      "description": "",
+      "description": "企劃LOGO設計\n以開 VOLVO 帶大家去吃美食為主題的企劃",
       "descriptionEn": "",
-      "cover": "",
+      "cover": "assets/00eb47d4-592f-4449-93d3-095c315541b1.jpg",
       "gallery": [
-        "assets/12cf969a-414c-43c9-afef-89db35f9f787.jpg",
-        "assets/250c8be7-e0a1-45da-a93b-e8b9fb7703ca.jpg",
-        "assets/51b2897c-628f-4b83-bec5-52b091bacfa5.jpg",
-        "assets/528f4f97-6881-46a2-8a35-146c6cb50a7a.jpg",
-        "assets/73e15cec-d84f-42b9-9965-b4ab21e90503.jpg",
-        "assets/052fb399-f023-4db5-99bb-5f6f4c49cb89.jpg"
+        "assets/b36afbc1-08f7-4da9-b574-09392bd894db.png",
+        "assets/8a742ea0-0156-46d2-9bc2-9ecdd29f3e51.png",
+        "assets/953beaab-2ed6-4bbc-a80d-345d860d27a6.png",
+        "assets/3ebd80bd-b266-479c-9522-4f372100bbeb.png"
       ],
-      "hero": false,
-      "bookPages": [],
+      "hero": true,
+      "coverCaption": "凱銳食在行 企劃LOGO設計",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": "",
       "fbPosts": [
         {
           "images": [],
@@ -1615,10 +1623,7 @@
         }
       ],
       "visible": true,
-      "printSeries": true,
-      "bookMode": false,
-      "bookDirection": "ltr",
-      "bookFormat": "single",
+      "printSeries": false,
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
@@ -1627,16 +1632,7 @@
       "socialName": "",
       "socialAvatar": "",
       "socialText": "",
-      "socialImages": [],
-      "coverCaption": "",
-      "galleryCaptions": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "heroImage": ""
+      "socialImages": []
     }
   ]
 }
