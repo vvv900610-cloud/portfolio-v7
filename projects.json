@@ -11,7 +11,7 @@
     "siteName": "VISUAL DESIGN",
     "browserTitle": "個人視覺設計作品集｜Design Portfolio",
     "siteHeadline": "Make Ideas Visible.",
-    "siteSubtitle": "用設計記錄想法，讓創意成為日常",
+    "siteSubtitle": "讓每一個想法被看見。",
     "navWork": "",
     "navAbout": "",
     "navContact": "",
@@ -536,38 +536,6 @@
       "socialImages": []
     },
     {
-      "id": "p1796204184240mzty",
-      "title": "生日賀圖",
-      "titleEn": "",
-      "brand": "SUZUKI",
-      "category": "Event & Print",
-      "description": "",
-      "descriptionEn": "",
-      "cover": "",
-      "gallery": [
-        "assets/3f4fbeaf-93ab-49fd-b1a7-0dfcd7a51f1c.jpg",
-        "assets/1cc0b71e-8153-4397-b161-405623f41072.jpg",
-        "assets/71b39f49-8e2e-4688-8cac-c512fbc79cf1.jpg"
-      ],
-      "hero": false,
-      "visible": true,
-      "printSeries": true,
-      "socialLayout": "auto",
-      "socialFormat": "normal",
-      "lineType": "image",
-      "lineMenuSize": "large",
-      "lineMenuTitle": "圖文選單",
-      "socialName": "",
-      "socialAvatar": "",
-      "socialText": "",
-      "socialImages": [],
-      "coverCaption": "",
-      "galleryCaptions": [
-        ""
-      ],
-      "heroImage": ""
-    },
-    {
       "id": "p1796210879918kqpn",
       "title": "商品文宣",
       "titleEn": "",
@@ -604,21 +572,140 @@
       "heroImage": ""
     },
     {
-      "id": "p1796203669805ywmk",
-      "title": "賀卡印刷",
+      "id": "p1796612957155pa22",
+      "title": "型錄編排",
+      "titleEn": "",
+      "brand": "VOLVO",
+      "category": "Event & Print",
+      "description": "",
+      "descriptionEn": "",
+      "cover": "assets/fc258a0b-4af8-4584-b768-4fff493dd096.jpg",
+      "gallery": [],
+      "hero": false,
+      "bookPages": [
+        "assets/55b046a0-05e5-4494-ba34-4a8a4782787c.jpg",
+        "assets/a28990cb-ac15-4214-83d3-c649d9e89d17.jpg",
+        "assets/060272ff-21e4-4a4a-8835-dcf17e065940.jpg",
+        "assets/f0c49842-fef3-4334-a585-4e948cdde5ef.jpg",
+        "assets/22a9a87f-074e-40ba-94ee-93aa4dd06f2f.jpg",
+        "assets/af4ccb7c-b287-4e03-b26e-4f9443a8b031.jpg",
+        "assets/449d643e-92d2-4d22-8d5d-26804a53555c.jpg",
+        "assets/292d843d-efd2-4c3a-bece-b33ffe168224.jpg",
+        "assets/eb72b291-66cd-4b41-96e8-6999fa3dcdec.jpg",
+        "assets/a108c5ae-df29-4a09-946e-10d86eac710e.jpg",
+        "assets/d3366482-34af-4d6e-8501-c6932b23427f.jpg",
+        "assets/510d115b-fa98-4869-9414-414601adb675.jpg",
+        "assets/578ed7bc-0b99-478d-aa6f-b0886b7df678.jpg",
+        "assets/22359e69-176b-4215-b729-89a98b9be51c.jpg",
+        "assets/b49808e6-37ae-47bf-87ff-168f598622a2.jpg",
+        "assets/69675215-beff-4bac-896f-f0343b47e0a2.jpg",
+        "assets/518408d2-ec99-439e-b5fb-dc3553da1923.jpg",
+        "assets/c90f9d2b-8c3c-408b-be75-facda74f8ae2.jpg",
+        "assets/e6ab079f-13cf-44b9-b4d1-1fd8b8666812.jpg",
+        "assets/1c27dacd-74ac-4a7f-ab06-28284c8e7dba.jpg",
+        "assets/1746d64a-6a18-4161-a85c-52dff98280bf.jpg",
+        "assets/d3d8c0d1-2a4c-473b-af59-bc4f3e55f1d5.jpg",
+        "assets/dbd771f5-6d30-4161-825e-bc8cd07db1cf.jpg",
+        "assets/b9c64ae9-51ce-435c-8bae-a75763112229.jpg",
+        "assets/c7fb7558-b6f2-4167-8c6c-d4b5b26532bf.jpg",
+        "assets/a6fb4df2-3844-4848-84c3-c7e4a3ab3a7c.jpg",
+        "assets/efe63570-e9d3-4f7e-b2ca-5e6b61ca04b1.jpg",
+        "assets/39aed730-edc3-445e-ab30-eb560328975b.jpg",
+        "assets/45c082a7-660b-4b9c-8f0d-0fb93306bf23.jpg",
+        "assets/89118b56-90a1-4123-b23d-ef4b63d7b824.jpg",
+        "assets/c125c4f6-4d6c-4d6c-9bf6-f643673d6637.jpg",
+        "assets/12096480-de51-4455-a742-1fcaa23a3e59.jpg",
+        "assets/89513696-c539-459a-b719-f3fd9e5e8ea8.jpg",
+        "assets/d735960f-1284-493e-ad4f-411654bea27f.jpg",
+        "assets/d405da6f-ad3e-498b-be18-85146882e7a0.jpg",
+        "assets/c0bfa404-7e5d-455f-ad67-b88b4ff11aa1.jpg",
+        "assets/848051ab-29ed-487f-94cd-0f6ca76f2493.jpg",
+        "assets/2cf66ff0-be12-43e7-ae74-92e39936923f.jpg",
+        "assets/2b553815-f57f-49c2-82ab-2da1b7fc2301.jpg",
+        "assets/822f1087-174e-44ce-9d7d-e54bd28c08a7.jpg",
+        "assets/5d138f22-6316-457c-9a17-c3dd62d3ee82.jpg",
+        "assets/e773992b-6082-4278-bf3a-95de76ee640c.jpg",
+        "assets/3986203d-a16b-4ec7-a2c8-30f6fad6f8da.jpg",
+        "assets/e3121593-a632-4871-be7a-6b89cb9a7c83.jpg",
+        "assets/ac43defe-956a-4e12-b557-dc181b306cdb.jpg",
+        "assets/ec7917e8-452e-4429-9345-4eb7373a90e0.jpg",
+        "assets/c09b4a40-099f-4457-963f-9a6b0fd953f8.jpg",
+        "assets/8fee25d6-e6a0-4de0-8f4e-e61f13a53b67.jpg",
+        "assets/6c4cf703-a481-497e-ac21-aa12e414030d.jpg",
+        "assets/2f4be861-19c2-40d7-998f-57de88bc943e.jpg",
+        "assets/720930a0-02a8-4ec0-8f00-f8c5ea4bfae5.jpg",
+        "assets/166098ac-2243-4541-9fd7-cf12c74af975.jpg",
+        "assets/276138eb-eaee-43de-a961-1fe4c89a139a.jpg",
+        "assets/f990caf8-39cd-4520-9d99-8449114bc99e.jpg",
+        "assets/e6fb1fa6-595e-4faf-a860-da91ba69daae.jpg",
+        "assets/49e3aeba-b510-47d1-b334-d457c1848968.jpg",
+        "assets/180dbe85-f6fe-446d-8476-ded636f2f847.jpg",
+        "assets/ec2d423b-2823-4c7f-a090-fe807125809a.jpg",
+        "assets/6c3cc1b6-9bec-492d-8a3f-c06b1ea4e892.jpg",
+        "assets/38d2e0f4-f686-4625-91b8-6bf0e873315e.jpg"
+      ],
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
+      "visible": true,
+      "printSeries": false,
+      "bookMode": true,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
+      "socialLayout": "auto",
+      "socialFormat": "normal",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "",
+      "socialImages": [],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
+    },
+    {
+      "id": "p17962691673108cjy",
+      "title": "車主護照",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Event & Print",
       "description": "",
       "descriptionEn": "",
-      "cover": "",
-      "gallery": [
-        "assets/e12cc31e-74fc-4b59-b7d3-788460fa5d90.png",
-        "assets/8776b239-6026-490d-aa0c-c6d93b6ded5d.png"
-      ],
+      "cover": "assets/02e99814-7244-4e51-b37c-e755a46fb5ad.jpg",
+      "gallery": [],
       "hero": false,
+      "bookPages": [
+        "assets/9683a40f-0652-4c58-abf5-aadc45e2da7b.jpg",
+        "assets/514aca46-936b-4556-b0ac-380fddef09eb.jpg",
+        "assets/0a31c065-c48f-42f2-91ef-87c308411241.jpg",
+        "assets/798a9aaf-bfda-4d13-9e74-ad1983448625.jpg",
+        "assets/701149a6-1fd0-406c-a3b1-c60f571bff78.jpg",
+        "assets/ed9c13a6-f92b-484f-8e26-de9f8faac832.jpg",
+        "assets/e361abe8-bb2b-4c22-9f47-ceb752df8b01.jpg",
+        "assets/e6e4ff74-cf4b-42ff-a78a-fcb0a0972ce5.jpg",
+        "assets/4b4a20f8-ac78-4803-9bdf-29b756cb999d.jpg",
+        "assets/ef730a29-f84a-4f3a-bdcf-ab8ecb5d894c.jpg",
+        "assets/064041d4-e4f2-4e4c-8646-7e9d6ee1762b.jpg",
+        "assets/be71771d-0dd2-4f27-ba40-9805ca0d335d.jpg"
+      ],
+      "fbPosts": [
+        {
+          "images": [],
+          "text": ""
+        }
+      ],
       "visible": true,
-      "printSeries": true,
+      "printSeries": false,
+      "bookMode": true,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
@@ -712,41 +799,22 @@
       ]
     },
     {
-      "id": "p17962691673108cjy",
-      "title": "車主護照",
+      "id": "p1796204184240mzty",
+      "title": "生日賀圖",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Event & Print",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/02e99814-7244-4e51-b37c-e755a46fb5ad.jpg",
-      "gallery": [],
+      "cover": "",
+      "gallery": [
+        "assets/3f4fbeaf-93ab-49fd-b1a7-0dfcd7a51f1c.jpg",
+        "assets/1cc0b71e-8153-4397-b161-405623f41072.jpg",
+        "assets/71b39f49-8e2e-4688-8cac-c512fbc79cf1.jpg"
+      ],
       "hero": false,
-      "bookPages": [
-        "assets/9683a40f-0652-4c58-abf5-aadc45e2da7b.jpg",
-        "assets/514aca46-936b-4556-b0ac-380fddef09eb.jpg",
-        "assets/0a31c065-c48f-42f2-91ef-87c308411241.jpg",
-        "assets/798a9aaf-bfda-4d13-9e74-ad1983448625.jpg",
-        "assets/701149a6-1fd0-406c-a3b1-c60f571bff78.jpg",
-        "assets/ed9c13a6-f92b-484f-8e26-de9f8faac832.jpg",
-        "assets/e361abe8-bb2b-4c22-9f47-ceb752df8b01.jpg",
-        "assets/e6e4ff74-cf4b-42ff-a78a-fcb0a0972ce5.jpg",
-        "assets/4b4a20f8-ac78-4803-9bdf-29b756cb999d.jpg",
-        "assets/ef730a29-f84a-4f3a-bdcf-ab8ecb5d894c.jpg",
-        "assets/064041d4-e4f2-4e4c-8646-7e9d6ee1762b.jpg",
-        "assets/be71771d-0dd2-4f27-ba40-9805ca0d335d.jpg"
-      ],
-      "fbPosts": [
-        {
-          "images": [],
-          "text": ""
-        }
-      ],
       "visible": true,
-      "printSeries": false,
-      "bookMode": true,
-      "bookDirection": "ltr",
-      "bookFormat": "single",
+      "printSeries": true,
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
@@ -1123,8 +1191,8 @@
       "heroImage": ""
     },
     {
-      "id": "p17962045639512enq",
-      "title": "明信片",
+      "id": "p1796203669805ywmk",
+      "title": "賀卡印刷",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Event & Print",
@@ -1132,8 +1200,8 @@
       "descriptionEn": "",
       "cover": "",
       "gallery": [
-        "assets/9a19fed0-34e0-4fde-a5f1-762f02064999.png",
-        "assets/4ddf317f-4235-4b9f-a084-dd8bc71d3853.png"
+        "assets/e12cc31e-74fc-4b59-b7d3-788460fa5d90.png",
+        "assets/8776b239-6026-490d-aa0c-c6d93b6ded5d.png"
       ],
       "hero": false,
       "visible": true,
@@ -1198,8 +1266,8 @@
       "bookFormat": "single"
     },
     {
-      "id": "p17962632126166c99",
-      "title": "禮贈品",
+      "id": "p17962045639512enq",
+      "title": "明信片",
       "titleEn": "",
       "brand": "SUZUKI",
       "category": "Event & Print",
@@ -1207,17 +1275,10 @@
       "descriptionEn": "",
       "cover": "",
       "gallery": [
-        "assets/55c1b448-2a64-4025-bcd6-867c46751b0c.png",
-        "assets/0be6e6be-05d1-4475-a0f9-699117dc1d61.png",
-        "assets/ab49bcb8-5797-4236-a27a-31e85bcd2146.png"
+        "assets/9a19fed0-34e0-4fde-a5f1-762f02064999.png",
+        "assets/4ddf317f-4235-4b9f-a084-dd8bc71d3853.png"
       ],
       "hero": false,
-      "fbPosts": [
-        {
-          "images": [],
-          "text": ""
-        }
-      ],
       "visible": true,
       "printSeries": true,
       "socialLayout": "auto",
@@ -1231,9 +1292,7 @@
       "socialImages": [],
       "coverCaption": "",
       "galleryCaptions": [
-        "JVOC 維京車隊漁夫帽 (AI 模擬圖)",
-        "SUZUKI 硅藻土吸水杯墊 (AI 模擬圖)",
-        "SUZUKI 圓扇設計 (AI 模擬圖)"
+        ""
       ],
       "heroImage": ""
     },
@@ -1323,78 +1382,20 @@
       "heroImage": ""
     },
     {
-      "id": "p1796612957155pa22",
-      "title": "型錄編排",
+      "id": "p17962632126166c99",
+      "title": "禮贈品",
       "titleEn": "",
-      "brand": "VOLVO",
+      "brand": "SUZUKI",
       "category": "Event & Print",
       "description": "",
       "descriptionEn": "",
-      "cover": "assets/fc258a0b-4af8-4584-b768-4fff493dd096.jpg",
-      "gallery": [],
-      "hero": false,
-      "bookPages": [
-        "assets/55b046a0-05e5-4494-ba34-4a8a4782787c.jpg",
-        "assets/a28990cb-ac15-4214-83d3-c649d9e89d17.jpg",
-        "assets/060272ff-21e4-4a4a-8835-dcf17e065940.jpg",
-        "assets/f0c49842-fef3-4334-a585-4e948cdde5ef.jpg",
-        "assets/22a9a87f-074e-40ba-94ee-93aa4dd06f2f.jpg",
-        "assets/af4ccb7c-b287-4e03-b26e-4f9443a8b031.jpg",
-        "assets/449d643e-92d2-4d22-8d5d-26804a53555c.jpg",
-        "assets/292d843d-efd2-4c3a-bece-b33ffe168224.jpg",
-        "assets/eb72b291-66cd-4b41-96e8-6999fa3dcdec.jpg",
-        "assets/a108c5ae-df29-4a09-946e-10d86eac710e.jpg",
-        "assets/d3366482-34af-4d6e-8501-c6932b23427f.jpg",
-        "assets/510d115b-fa98-4869-9414-414601adb675.jpg",
-        "assets/578ed7bc-0b99-478d-aa6f-b0886b7df678.jpg",
-        "assets/22359e69-176b-4215-b729-89a98b9be51c.jpg",
-        "assets/b49808e6-37ae-47bf-87ff-168f598622a2.jpg",
-        "assets/69675215-beff-4bac-896f-f0343b47e0a2.jpg",
-        "assets/518408d2-ec99-439e-b5fb-dc3553da1923.jpg",
-        "assets/c90f9d2b-8c3c-408b-be75-facda74f8ae2.jpg",
-        "assets/e6ab079f-13cf-44b9-b4d1-1fd8b8666812.jpg",
-        "assets/1c27dacd-74ac-4a7f-ab06-28284c8e7dba.jpg",
-        "assets/1746d64a-6a18-4161-a85c-52dff98280bf.jpg",
-        "assets/d3d8c0d1-2a4c-473b-af59-bc4f3e55f1d5.jpg",
-        "assets/dbd771f5-6d30-4161-825e-bc8cd07db1cf.jpg",
-        "assets/b9c64ae9-51ce-435c-8bae-a75763112229.jpg",
-        "assets/c7fb7558-b6f2-4167-8c6c-d4b5b26532bf.jpg",
-        "assets/a6fb4df2-3844-4848-84c3-c7e4a3ab3a7c.jpg",
-        "assets/efe63570-e9d3-4f7e-b2ca-5e6b61ca04b1.jpg",
-        "assets/39aed730-edc3-445e-ab30-eb560328975b.jpg",
-        "assets/45c082a7-660b-4b9c-8f0d-0fb93306bf23.jpg",
-        "assets/89118b56-90a1-4123-b23d-ef4b63d7b824.jpg",
-        "assets/c125c4f6-4d6c-4d6c-9bf6-f643673d6637.jpg",
-        "assets/12096480-de51-4455-a742-1fcaa23a3e59.jpg",
-        "assets/89513696-c539-459a-b719-f3fd9e5e8ea8.jpg",
-        "assets/d735960f-1284-493e-ad4f-411654bea27f.jpg",
-        "assets/d405da6f-ad3e-498b-be18-85146882e7a0.jpg",
-        "assets/c0bfa404-7e5d-455f-ad67-b88b4ff11aa1.jpg",
-        "assets/848051ab-29ed-487f-94cd-0f6ca76f2493.jpg",
-        "assets/2cf66ff0-be12-43e7-ae74-92e39936923f.jpg",
-        "assets/2b553815-f57f-49c2-82ab-2da1b7fc2301.jpg",
-        "assets/822f1087-174e-44ce-9d7d-e54bd28c08a7.jpg",
-        "assets/5d138f22-6316-457c-9a17-c3dd62d3ee82.jpg",
-        "assets/e773992b-6082-4278-bf3a-95de76ee640c.jpg",
-        "assets/3986203d-a16b-4ec7-a2c8-30f6fad6f8da.jpg",
-        "assets/e3121593-a632-4871-be7a-6b89cb9a7c83.jpg",
-        "assets/ac43defe-956a-4e12-b557-dc181b306cdb.jpg",
-        "assets/ec7917e8-452e-4429-9345-4eb7373a90e0.jpg",
-        "assets/c09b4a40-099f-4457-963f-9a6b0fd953f8.jpg",
-        "assets/8fee25d6-e6a0-4de0-8f4e-e61f13a53b67.jpg",
-        "assets/6c4cf703-a481-497e-ac21-aa12e414030d.jpg",
-        "assets/2f4be861-19c2-40d7-998f-57de88bc943e.jpg",
-        "assets/720930a0-02a8-4ec0-8f00-f8c5ea4bfae5.jpg",
-        "assets/166098ac-2243-4541-9fd7-cf12c74af975.jpg",
-        "assets/276138eb-eaee-43de-a961-1fe4c89a139a.jpg",
-        "assets/f990caf8-39cd-4520-9d99-8449114bc99e.jpg",
-        "assets/e6fb1fa6-595e-4faf-a860-da91ba69daae.jpg",
-        "assets/49e3aeba-b510-47d1-b334-d457c1848968.jpg",
-        "assets/180dbe85-f6fe-446d-8476-ded636f2f847.jpg",
-        "assets/ec2d423b-2823-4c7f-a090-fe807125809a.jpg",
-        "assets/6c3cc1b6-9bec-492d-8a3f-c06b1ea4e892.jpg",
-        "assets/38d2e0f4-f686-4625-91b8-6bf0e873315e.jpg"
+      "cover": "",
+      "gallery": [
+        "assets/55c1b448-2a64-4025-bcd6-867c46751b0c.png",
+        "assets/0be6e6be-05d1-4475-a0f9-699117dc1d61.png",
+        "assets/ab49bcb8-5797-4236-a27a-31e85bcd2146.png"
       ],
+      "hero": false,
       "fbPosts": [
         {
           "images": [],
@@ -1402,10 +1403,7 @@
         }
       ],
       "visible": true,
-      "printSeries": false,
-      "bookMode": true,
-      "bookDirection": "ltr",
-      "bookFormat": "single",
+      "printSeries": true,
       "socialLayout": "auto",
       "socialFormat": "normal",
       "lineType": "image",
@@ -1417,21 +1415,95 @@
       "socialImages": [],
       "coverCaption": "",
       "galleryCaptions": [
-        ""
+        "JVOC 維京車隊漁夫帽 (AI 模擬圖)",
+        "SUZUKI 硅藻土吸水杯墊 (AI 模擬圖)",
+        "SUZUKI 圓扇設計 (AI 模擬圖)"
       ],
       "heroImage": ""
     },
     {
-      "id": "p1796613309224mm5l",
-      "title": "未命名作品",
+      "id": "p1796614447512l073",
+      "title": "情人節特輯-約會地圖",
       "titleEn": "",
       "brand": "SUZUKI",
-      "category": "Campaign Design",
+      "category": "Social & Digital",
       "description": "",
       "descriptionEn": "",
       "cover": "",
       "gallery": [],
-      "hero": false
+      "hero": false,
+      "bookPages": [],
+      "fbPosts": [
+        {
+          "images": [
+            "assets/527d6328-4349-4482-b90d-97475d8f0c14.jpg",
+            "assets/25194a05-8b25-4566-8615-88abfb370d1f.jpg",
+            "assets/eda8270b-60cd-41c1-aa16-59cf46acee3f.jpg",
+            "assets/37666ae6-0cc1-40b2-af05-5156a94267ef.jpg"
+          ],
+          "text": "【SUZUKI 凱騰鈴木｜飛機巷不只追機也追心✈️】\n🏖 約會地圖第一站：大直飛機巷 ✨\n這次沒有華麗排場也沒有擠進熱門餐廳\n而是開著可愛好停的 IGNIS\n來到城市的飛行角落-大直飛機巷\n等飛機降落的瞬間也等你說出那句悄悄話\n飛機掠過的轟隆聲是戀愛心跳的節奏\n不喧鬧卻有剛剛好的浪漫氛圍\n📍為什麼選 IGNIS 當約會神隊友？\n✔可愛又好停，優雅卡位，輕鬆拿下飛機巷第一排\n✔後車廂掀開就能坐，直接變身機場觀景台，邊聊天邊等飛機降落\n✔大片前擋＋高座椅設計，飛機看得清清楚楚，不怕錯過任何瞬間\n愛情不一定要高調\n有時候一台好車一個會聊天的地方\n就能製造專屬你們的甜蜜時光\n下一場旅行不如就讓 IGNIS 陪你「降落」在心動現場❤️\n歡迎來凱騰鈴木展示中心賞車試乘吧！\n線上預約試駕：https://reurl.cc/NlN73e\nSUZUKI 凱騰鈴木汽車\n📍南港展示暨服務中心 | 02-2789-1588\n台北市南港區南港路三段133號\n📍基隆展示暨服務中心 | 02-2456-0699\n基隆市七堵區俊德街1-1號\n📍民族展示暨服務中心 | 02-2518-0809 \n台北市中山區民族東路97-1號\n📍北投展示暨服務中心 | 02-2821-1128 \n台北市北投區承德路六段337號\n📍內湖展示中心 | 02-2793-0198\n台北市內湖區新湖二路168號"
+        },
+        {
+          "images": [
+            "assets/7387d193-9436-4e9e-aa74-e3d9f6d49d53.jpg",
+            "assets/bb15ee24-7527-4ce3-a2cd-52f91b499e27.jpg",
+            "assets/80a8296a-fed7-478c-a6a4-b37c0e300b6c.jpg",
+            "assets/e6cc40d3-52b9-4271-98b5-68666a0dd613.jpg"
+          ],
+          "text": "【SUZUKI 凱騰鈴木｜北海岸尋找專屬浪漫】\n🏖七夕約會地圖第二站：北海岸✨\n夏天的海像是約會氣氛的最佳背景\n不吵不鬧只有海風和笑聲\n這一站我們開著全能跨界 S-CROSS\n穿越城市與山海交界\n駛向北海岸為那場專屬兩人的浪漫約會🌅\n🔍浪漫細節我們都幫你想好\n➤ 全景天窗｜仰望天空、迎接陽光，讓每段旅程都有浪漫天幕\n➤ 人體工學駕駛座椅｜長途不疲憊，專注欣賞沿途風景與彼此笑容\n➤ 可收折後照鏡｜視野清晰又方便停車，海邊小巷也能輕鬆駛入\n剛剛好的風 剛剛好的光\n還有剛剛好在你身邊的那個人\n開著 S-CROSS 讓約會不再只是吃飯看電影\n讓你們的故事從北海岸的海風開始寫起 💌\n歡迎來凱騰鈴木展示中心賞車試乘吧！\n線上預約試駕：https://reurl.cc/NlN73e\nSUZUKI 凱騰鈴木汽車\n📍南港展示暨服務中心 | 02-2789-1588\n台北市南港區南港路三段133號\n📍基隆展示暨服務中心 | 02-2456-0699\n基隆市七堵區俊德街1-1號\n📍民族展示暨服務中心 | 02-2518-0809 \n台北市中山區民族東路97-1號\n📍北投展示暨服務中心 | 02-2821-1128 \n台北市北投區承德路六段337號\n📍內湖展示中心 | 02-2793-0198\n台北市內湖區新湖二路168號"
+        },
+        {
+          "images": [
+            "assets/89c54de9-e332-4602-b81e-aedb1e4cb24f.jpg",
+            "assets/6f98cf29-e2c5-433c-80f1-e26ed0f88a0b.jpg",
+            "assets/977b8670-ff72-4da8-937e-04748b9bd5ba.jpg",
+            "assets/7de65939-0e18-41c0-942e-505aca5b1550.jpg"
+          ],
+          "text": "【SUZUKI 凱騰鈴木｜SWIFT帶你走過戀愛的風景線 💙】\n🏖 約會地圖第三站：新北不厭亭✨\n浪漫不一定要大排場\n開著靈巧好開的 SWIFT 往山裡鑽\n沿著彎彎曲曲的不厭公路一路向上\n在轉角遇見雲霧 山風 還有最美的你\n這條路像極了戀愛的模樣\n有起有伏但只要彼此牽著手\n就能到達那片視野開闊的風景\n📍為什麼選 SWIFT？\n✔小車靈活好停｜彎多景點、觀景平台都不怕沒位置\n✔優異操控感｜山路過彎更順手，開起來像在跳舞\n✔省油又有勁｜遠一點的浪漫也能說走就走\n車停在不厭亭觀景台\n一起吹著山風、看著山海相依的天際線\u000b拍下一張笑得最真、風景最美的合照\u000b\n歡迎來凱騰鈴木展示中心賞車試乘吧！\n線上預約試駕：https://reurl.cc/NlN73e\nSUZUKI 凱騰鈴木汽車\n📍南港展示暨服務中心 | 02-2789-1588\n台北市南港區南港路三段133號\n📍基隆展示暨服務中心 | 02-2456-0699\n基隆市七堵區俊德街1-1號\n📍民族展示暨服務中心 | 02-2518-0809 \n台北市中山區民族東路97-1號\n📍北投展示暨服務中心 | 02-2821-1128 \n台北市北投區承德路六段337號\n📍內湖展示中心 | 02-2793-0198\n台北市內湖區新湖二路168號"
+        },
+        {
+          "images": [
+            "assets/abab1299-db66-4eb3-84c4-4c393c1a08f6.jpg",
+            "assets/df94c6d4-cfcb-4749-8340-74733718c841.jpg",
+            "assets/ff230aa3-5bfc-410a-93ad-c61b69a82ea4.jpg",
+            "assets/5342e3ca-0b86-4b66-ae90-6ee71a15e64b.jpg"
+          ],
+          "text": "【SUZUKI 凱騰鈴木｜把浪漫開到宜蘭市區】\n🍨約會地圖第四站：阿宗芋冰💜\n愛情有時候，不需要太複雜\n就像兩個人並肩坐在車裡聊著天\n一路開到宜蘭\n只為那一口甜到心裡的芋冰\nVITARA 陪你把平凡的一天變成最難忘的小旅行\n📍VITARA 約會優勢\n✔ 俐落線條 x 自信登場，搭配銳利頭燈，自信滿滿的第一印象，帥氣又不失親合\n✔ 簡約設計 x 穩重陪伴，俐落車尾線條收尾，展現出沉穩自在的氛圍\n停在阿宗芋冰店門口\nVITARA 就像一艘小小移動冰箱\n陪你抵擋夏日炎熱也把笑容和甜味一起留在旅途裡\n開著 VITARA 一起把浪漫寫進宜蘭的日常風景✨\nSUZUKI 凱騰鈴木汽車\n📍南港展示暨服務中心 | 02-2789-1588\n台北市南港區南港路三段133號\n📍基隆展示暨服務中心 | 02-2456-0699\n基隆市七堵區俊德街1-1號\n📍民族展示暨服務中心 | 02-2518-0809 \n台北市中山區民族東路97-1號\n📍北投展示暨服務中心 | 02-2821-1128 \n台北市北投區承德路六段337號\n📍內湖展示中心 | 02-2793-0198\n台北市內湖區新湖二路168號"
+        },
+        {
+          "images": [
+            "assets/5db700bd-8e61-4903-8c75-372af9ffa668.jpg",
+            "assets/2cbe4ba6-baf0-4074-8fc5-bb8a0a50cb20.jpg",
+            "assets/a4567053-b50d-4bac-88b6-66e68e5c78bd.jpg",
+            "assets/e931af42-eed0-4721-8d6d-c06659bf468c.jpg"
+          ],
+          "text": "【SUZUKI 凱騰鈴木｜走進東澳秘境海灣的風與你】\n🏝約會地圖最終站：宜蘭東澳秘境海灣🌊\n誰說約會一定要高級餐廳？\n有時候最動人的浪漫是一場熱血的冒險\n開著野性滿點的 JIMNY\u000b沿著林道、穿過山坡\n一路闖進宜蘭東澳的那片神秘海灣\n📍景點座標：東澳秘境海灣\nJIMNY 4WD帶你直達，坐在尾門敞開的車後箱\n海聲是音樂、星空是燈光，你們是彼此最好的風景。\n🔍JIMNY × 約會機能大公開\n➤ALLGRIP PRO 四輪驅動｜征服碎石、濕地、斷崖小路都安心\n➤經典方正造型｜情侶合照自帶探險感，隨便拍都超像旅遊雜誌\n➤車邊遮陽帳｜車邊遮陽帳｜午後海風＋夕陽氛圍，戶外約會更Chill🌅\n城市的燈光會退，但一起走過的這條路會留下記憶\n開上 JIMNY來一場冒險吧~\nSUZUKI 凱騰鈴木汽車\n📍南港展示暨服務中心 | 02-2789-1588\n台北市南港區南港路三段133號\n📍基隆展示暨服務中心 | 02-2456-0699\n基隆市七堵區俊德街1-1號\n📍民族展示暨服務中心 | 02-2518-0809 \n台北市中山區民族東路97-1號\n📍北投展示暨服務中心 | 02-2821-1128 \n台北市北投區承德路六段337號\n📍內湖展示中心 | 02-2793-0198\n台北市內湖區新湖二路168號 "
+        }
+      ],
+      "visible": true,
+      "printSeries": false,
+      "bookMode": false,
+      "bookDirection": "ltr",
+      "bookFormat": "single",
+      "socialLayout": "auto",
+      "socialFormat": "multi",
+      "lineType": "image",
+      "lineMenuSize": "large",
+      "lineMenuTitle": "圖文選單",
+      "socialName": "",
+      "socialAvatar": "",
+      "socialText": "【SUZUKI 凱騰鈴木｜飛機巷不只追機也追心✈️】\n🏖 約會地圖第一站：大直飛機巷 ✨\n這次沒有華麗排場也沒有擠進熱門餐廳\n而是開著可愛好停的 IGNIS\n來到城市的飛行角落-大直飛機巷\n等飛機降落的瞬間也等你說出那句悄悄話\n飛機掠過的轟隆聲是戀愛心跳的節奏\n不喧鬧卻有剛剛好的浪漫氛圍\n📍為什麼選 IGNIS 當約會神隊友？\n✔可愛又好停，優雅卡位，輕鬆拿下飛機巷第一排\n✔後車廂掀開就能坐，直接變身機場觀景台，邊聊天邊等飛機降落\n✔大片前擋＋高座椅設計，飛機看得清清楚楚，不怕錯過任何瞬間\n愛情不一定要高調\n有時候一台好車一個會聊天的地方\n就能製造專屬你們的甜蜜時光\n下一場旅行不如就讓 IGNIS 陪你「降落」在心動現場❤️\n歡迎來凱騰鈴木展示中心賞車試乘吧！\n線上預約試駕：https://reurl.cc/NlN73e\nSUZUKI 凱騰鈴木汽車\n📍南港展示暨服務中心 | 02-2789-1588\n台北市南港區南港路三段133號\n📍基隆展示暨服務中心 | 02-2456-0699\n基隆市七堵區俊德街1-1號\n📍民族展示暨服務中心 | 02-2518-0809 \n台北市中山區民族東路97-1號\n📍北投展示暨服務中心 | 02-2821-1128 \n台北市北投區承德路六段337號\n📍內湖展示中心 | 02-2793-0198\n台北市內湖區新湖二路168號",
+      "socialImages": [
+        "assets/527d6328-4349-4482-b90d-97475d8f0c14.jpg",
+        "assets/25194a05-8b25-4566-8615-88abfb370d1f.jpg",
+        "assets/eda8270b-60cd-41c1-aa16-59cf46acee3f.jpg",
+        "assets/37666ae6-0cc1-40b2-af05-5156a94267ef.jpg"
+      ],
+      "coverCaption": "",
+      "galleryCaptions": [
+        ""
+      ],
+      "heroImage": ""
     }
   ]
 }
