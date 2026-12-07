@@ -1,0 +1,68 @@
+name: Generate WebP previews
+on:
+  push:
+    branches: [main]
+    paths: ['projects.json', 'assets/**', '.github/workflows/previews.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: portfolio-previews
+  cancel-in-progress: false
+jobs:
+  previews:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow
+      - name: Generate previews without changing originals
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          from PIL import Image, ImageOps
+          data=json.loads(Path('projects.json').read_text())
+          paths=set()
+          def walk(x):
+              if isinstance(x,dict):
+                  for v in x.values(): walk(v)
+              elif isinstance(x,list):
+                  for v in x: walk(v)
+              elif isinstance(x,str) and x.startswith('assets/') and Path(x).suffix.lower() in ('.jpg','.jpeg','.png','.webp'):
+                  paths.add(x)
+          walk(data)
+          out=Path('previews')
+          out.mkdir(exist_ok=True)
+          mapping={}
+          for src in sorted(paths):
+              p=Path(src)
+              if not p.is_file() or not p.resolve().is_relative_to(Path('assets').resolve()): continue
+              try:
+                  key=hashlib.sha256(p.read_bytes()).hexdigest()[:24]
+                  dest=out/(key+'.webp')
+                  if not dest.exists():
+                      with Image.open(p) as im:
+                          im=ImageOps.exif_transpose(im)
+                          im.thumbnail((1920,1920),Image.Resampling.LANCZOS)
+                          im.convert('RGBA' if 'A' in im.getbands() or 'transparency' in im.info else 'RGB').save(dest,'WEBP',quality=85,method=4)
+                  mapping[src]=dest.as_posix()
+              except Exception as e:
+                  print(src,e)
+          Path('previews.json').write_text(json.dumps(mapping,ensure_ascii=False,indent=2)+'\n')
+          print('Generated mapping:',len(mapping))
+          PY
+      - name: Commit generated files
+        run: |
+          git config user.name "portfolio-preview-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add previews previews.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate portfolio WebP previews"
+            git pull --rebase origin main
+            git push origin main
+          fi
